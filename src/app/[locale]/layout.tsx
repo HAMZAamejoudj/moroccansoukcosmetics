@@ -26,6 +26,7 @@ export async function generateMetadata({
   }
   return {
     metadataBase: new URL(base),
+    icons: { icon: "/favicon.ico", apple: "/images/logo-mark.png" },
     title: { default: t("defaultTitle"), template: `%s | ${t("siteName")}` },
     description: t("defaultDescription"),
     alternates: { canonical: locale === routing.defaultLocale ? base : `${base}/${locale}`, languages },

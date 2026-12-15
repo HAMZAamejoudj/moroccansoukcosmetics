@@ -99,9 +99,15 @@ export function HeroSlider({ slides, locale }: { slides: HeroSlideContent[]; loc
                 <p className="text-sm font-medium uppercase tracking-widest text-(--color-sand)">
                   {slide.eyebrow}
                 </p>
-                <h1 className="mt-4 text-[clamp(2.1rem,4.6vw,4rem)] font-semibold leading-[1.08]">
-                  {slide.title}
-                </h1>
+                {i === 0 ? (
+                  <h1 className="mt-4 text-[clamp(2.1rem,4.6vw,4rem)] font-semibold leading-[1.08]">
+                    {slide.title}
+                  </h1>
+                ) : (
+                  <h2 className="mt-4 text-[clamp(2.1rem,4.6vw,4rem)] font-semibold leading-[1.08]">
+                    {slide.title}
+                  </h2>
+                )}
                 <p className="mt-5 max-w-xl text-lg text-(--color-sand)">{slide.subtitle}</p>
                 <div className="mt-8">
                   <Link
