@@ -27,10 +27,8 @@ export async function generateMetadata({
   return {
     metadataBase: new URL(base),
     icons: {
-      icon: [
-        { url: "/favicon.ico", sizes: "any" },
-        { url: "/images/logo-mark.png", type: "image/png" },
-      ],
+      icon: "/images/logo-mark.png",
+      shortcut: "/images/logo-mark.png",
       apple: "/images/logo-mark.png",
     },
     title: { default: t("defaultTitle"), template: `%s | ${t("siteName")}` },
