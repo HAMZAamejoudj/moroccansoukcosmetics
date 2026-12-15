@@ -57,11 +57,35 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "100% Beauté Marocaine Naturelle",
-      "title": "Découvrez l'Art de la Beauté Marocaine",
-      "subtitle": "Explorez les cosmétiques traditionnels marocains, les ingrédients naturels et les rituels beauté intemporels pour des collections modernes.",
-      "ctaPrimary": "Découvrir Nos Produits",
-      "ctaSecondary": "Découvrir les Rituels Beauté Marocains"
+      "slides": [
+        {
+          "eyebrow": "Pressée à Marrakech",
+          "title": "L'Or Liquide du Maroc",
+          "subtitle": "Huile d'argan pressée à froid, sourcée et conditionnée avec soin — pour cheveux, peau et ongles.",
+          "cta": "Découvrir l'huile d'argan",
+          "href": "/products/argan-oil",
+          "image": "/images/products/argan-oil.webp",
+          "imageAlt": "Flacon d'huile d'argan biologique Moroccan Souk Cosmetics"
+        },
+        {
+          "eyebrow": "Une couleur introuvable ailleurs",
+          "title": "Le Nila, le bleu traditionnel marocain",
+          "subtitle": "Poudre et pierre de nila pures, utilisées depuis des générations dans les rituels de beauté marocains.",
+          "cta": "Découvrir le Nila",
+          "href": "/products/blue-nila",
+          "image": "/images/products/blue-nila.webp",
+          "imageAlt": "Seaux de poudre de nila bleue pure avec pierres de nila"
+        },
+        {
+          "eyebrow": "Le rituel du hammam",
+          "title": "Vapeur, purification, renouveau",
+          "subtitle": "Savon noir, gant kessa et eau de rose — les essentiels d'un hammam marocain authentique.",
+          "cta": "Découvrir le rituel",
+          "href": "/rituals/hammam-ritual",
+          "image": "/images/products/moroccan-black-soap.webp",
+          "imageAlt": "Savon noir marocain traditionnel (savon beldi)"
+        }
+      ]
     },
     "collectionsSection": {
       "title": "Découvrez Nos Collections",

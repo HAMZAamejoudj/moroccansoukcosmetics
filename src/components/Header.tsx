@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { LocaleSwitcher } from "./LocaleSwitcher";
 import { MobileNav } from "./MobileNav";
@@ -21,8 +22,15 @@ export async function Header({ locale }: { locale: Locale }) {
   return (
     <header className="sticky top-0 z-40 border-b border-(--color-line) bg-(--color-ivory)/95 backdrop-blur">
       <div className="container-site flex h-20 items-center justify-between gap-4">
-        <Link href="/" className="font-display text-xl font-semibold tracking-tight text-(--color-olive) shrink-0">
-          Moroccan Souk Cosmetics
+        <Link href="/" className="shrink-0" aria-label="Moroccan Souk Cosmetics — home">
+          <Image
+            src="/images/logo.png"
+            alt="Moroccan Souk Cosmetics"
+            width={1135}
+            height={349}
+            priority
+            className="h-10 w-auto md:h-12"
+          />
         </Link>
 
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Main">

@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { categories } from "@/data/categories";
 import { CONTACT } from "@/data/business";
@@ -15,9 +16,13 @@ export async function Footer({ locale }: { locale: Locale }) {
     <footer className="border-t border-(--color-line) bg-(--color-sand)">
       <div className="container-site grid gap-10 py-14 md:grid-cols-4">
         <div>
-          <p className="font-display text-lg font-semibold text-(--color-olive)">
-            Moroccan Souk Cosmetics
-          </p>
+          <Image
+            src="/images/logo.png"
+            alt="Moroccan Souk Cosmetics"
+            width={1135}
+            height={349}
+            className="h-9 w-auto"
+          />
           <p className="mt-3 max-w-xs text-sm text-(--color-ink-soft)">{t("about")}</p>
         </div>
 

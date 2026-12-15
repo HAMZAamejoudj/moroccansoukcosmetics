@@ -57,11 +57,35 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "100% Natural Moroccan Beauty",
-      "title": "Discover the Art of Moroccan Beauty",
-      "subtitle": "Explore traditional Moroccan cosmetics, natural ingredients and timeless beauty rituals for modern beauty collections.",
-      "ctaPrimary": "Explore Our Products",
-      "ctaSecondary": "Discover Moroccan Beauty Rituals"
+      "slides": [
+        {
+          "eyebrow": "Pressed in Marrakech",
+          "title": "The Liquid Gold of Morocco",
+          "subtitle": "Cold-pressed argan oil, sourced and bottled with care — for hair, skin and nails.",
+          "cta": "Shop Argan Oil",
+          "href": "/products/argan-oil",
+          "image": "/images/products/argan-oil.webp",
+          "imageAlt": "Bottle of Moroccan Souk Cosmetics organic argan oil"
+        },
+        {
+          "eyebrow": "A Colour Found Nowhere Else",
+          "title": "Nila — Morocco's Traditional Blue",
+          "subtitle": "Pure nila powder and stone, used for generations in Moroccan beauty rituals.",
+          "cta": "Discover Nila",
+          "href": "/products/blue-nila",
+          "image": "/images/products/blue-nila.webp",
+          "imageAlt": "Buckets of pure blue nila powder with nila stones"
+        },
+        {
+          "eyebrow": "The Hammam Ritual",
+          "title": "Steam, Cleanse, Renew",
+          "subtitle": "Black soap, kessa glove and rose water — the essentials of an authentic Moroccan hammam.",
+          "cta": "Explore the Ritual",
+          "href": "/rituals/hammam-ritual",
+          "image": "/images/products/moroccan-black-soap.webp",
+          "imageAlt": "Traditional Moroccan black soap (beldi soap)"
+        }
+      ]
     },
     "collectionsSection": {
       "title": "Explore Our Collections",

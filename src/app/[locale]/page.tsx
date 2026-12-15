@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { products, collections, rituals, blogPosts, t as loc } from "@/lib/data";
 import { ProductCard } from "@/components/ProductCard";
 import { ImagePlaceholder } from "@/components/ImagePlaceholder";
+import { HeroSlider, type HeroSlideContent } from "@/components/HeroSlider";
 import type { Locale } from "@/i18n/routing";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -24,25 +25,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   return (
     <>
       {/* 01 — Hero */}
-      <section className="relative overflow-hidden bg-(--color-olive) py-24 text-(--color-ivory) md:py-32">
-        <div className="container-site relative z-10 max-w-2xl">
-          <p className="text-sm font-medium uppercase tracking-widest text-(--color-sand)">
-            {t("hero.eyebrow")}
-          </p>
-          <h1 className="mt-4 text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.05]">
-            {t("hero.title")}
-          </h1>
-          <p className="mt-6 max-w-xl text-lg text-(--color-sand)">{t("hero.subtitle")}</p>
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Link href="/products" className="rounded-full bg-(--color-terracotta) px-6 py-3 text-sm font-medium text-(--color-ivory) hover:bg-(--color-terracotta-dark)">
-              {t("hero.ctaPrimary")}
-            </Link>
-            <Link href="/rituals" className="rounded-full border border-(--color-ivory)/40 px-6 py-3 text-sm font-medium hover:bg-(--color-ivory)/10">
-              {t("hero.ctaSecondary")}
-            </Link>
-          </div>
-        </div>
-      </section>
+      <HeroSlider slides={t.raw("hero.slides") as HeroSlideContent[]} locale={locale} />
 
       {/* 02 — Collections */}
       <section className="container-site py-20">
