@@ -1,0 +1,295 @@
+{
+  "meta": {
+    "siteName": "Moroccan Souk Cosmetics",
+    "defaultTitle": "Moroccan Souk Cosmetics | Authentic Moroccan Beauty Heritage",
+    "defaultDescription": "Discover authentic traditional Moroccan cosmetics, beauty rituals and heritage-inspired collections for professional buyers and retailers."
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "collections": "Collections",
+    "rituals": "Beauty Rituals",
+    "benefits": "Benefits",
+    "wholesale": "Wholesale",
+    "privateLabel": "Private Label",
+    "blog": "Blog",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "search": "Search",
+    "requestQuote": "Request a Quote",
+    "myCollection": "My Collection",
+    "menu": "Menu",
+    "close": "Close",
+    "language": "Language"
+  },
+  "footer": {
+    "about": "Moroccan Souk Cosmetics specializes in authentic traditional Moroccan beauty products for professional buyers, retailers and brand owners.",
+    "categories": "Categories",
+    "company": "Company",
+    "legal": "Legal",
+    "contact": "Contact",
+    "operatedBy": "Operated by Moroccan Organica, Marrakech, Morocco.",
+    "rightsReserved": "All rights reserved.",
+    "tagline": "Crafted with tradition in Morocco."
+  },
+  "common": {
+    "viewDetails": "View Details",
+    "requestQuote": "Request a Quote",
+    "addToCollection": "Add to Collection",
+    "removeFromCollection": "Remove",
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "exploreProducts": "Explore Our Products",
+    "discoverRituals": "Discover Moroccan Beauty Rituals",
+    "moq": "MOQ",
+    "onRequest": "On request",
+    "confirmedInQuotation": "Confirmed with your quotation",
+    "relatedProducts": "Complementary Products",
+    "relatedRituals": "Related Beauty Rituals",
+    "relatedArticles": "Related Articles",
+    "privateLabelAvailable": "Private label available",
+    "formats": "Available formats",
+    "backToProducts": "Back to all products",
+    "backToBlog": "Back to the journal",
+    "noResults": "No products match your search.",
+    "loading": "Loading…"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "100% Natural Moroccan Beauty",
+      "title": "Discover the Art of Moroccan Beauty",
+      "subtitle": "Explore traditional Moroccan cosmetics, natural ingredients and timeless beauty rituals for modern beauty collections.",
+      "ctaPrimary": "Explore Our Products",
+      "ctaSecondary": "Discover Moroccan Beauty Rituals"
+    },
+    "collectionsSection": {
+      "title": "Explore Our Collections",
+      "subtitle": "Curated assortments built around real Moroccan beauty rituals, not arbitrary product bundles."
+    },
+    "featuredSection": {
+      "title": "Featured Products",
+      "subtitle": "A starting selection from our traditional Moroccan beauty catalog."
+    },
+    "ritualsSection": {
+      "title": "Discover Moroccan Beauty Rituals",
+      "subtitle": "How traditional products relate to one another within real Moroccan beauty practice.",
+      "cta": "Explore the ritual"
+    },
+    "heritageSection": {
+      "title": "Moroccan Beauty Heritage",
+      "body": "Many of the ingredients in this catalog — argan oil, rose water, Ghassoul clay, black soap — have long-standing roles in Moroccan daily and ritual beauty practice, from the women's cooperatives of the Souss-Massa argan region to the hammams found in every Moroccan city. We present this context accurately, without inventing dates, founders or stories that cannot be verified."
+    },
+    "builderSection": {
+      "title": "Build Your Moroccan Beauty Collection",
+      "subtitle": "Select products, choose formats and quantities, and request one combined quotation.",
+      "cta": "Start Building"
+    },
+    "wholesaleSection": {
+      "title": "Professional Wholesale",
+      "body": "Bulk and retail-ready formats for distributors, retailers, spas and salons, with minimum order quantities confirmed per product.",
+      "cta": "See Wholesale Details"
+    },
+    "privateLabelSection": {
+      "title": "Private Label",
+      "body": "Build a heritage-inspired beauty collection under your own brand, with packaging and labeling options confirmed per product.",
+      "cta": "Explore Private Label"
+    },
+    "qualitySection": {
+      "title": "Quality and Authenticity",
+      "body": "We document product identity, origin and available certifications honestly — and say clearly when something is not yet confirmed, rather than displaying unverifiable claims."
+    },
+    "blogSection": {
+      "title": "The Beauty Journal",
+      "subtitle": "Original guides on traditional Moroccan beauty products and how to work with them.",
+      "cta": "View All Articles"
+    },
+    "finalCta": {
+      "title": "Let's Discuss Your Moroccan Beauty Collection",
+      "body": "Whether you need bulk supply, retail-ready products or a private label project, we are ready to help you build it.",
+      "ctaPrimary": "Contact Us",
+      "ctaSecondary": "Request a Quote"
+    }
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Traditional Moroccan beauty products for professional buyers.",
+    "searchPlaceholder": "Search products…",
+    "allCategories": "All Categories",
+    "category": "Category",
+    "productCount": "{count} products"
+  },
+  "productDetail": {
+    "overview": "Product Overview",
+    "culturalContext": "Moroccan Context",
+    "composition": "Composition & Characteristics",
+    "applications": "Cosmetic & Professional Applications",
+    "usage": "Usage & Precautions",
+    "packaging": "Packaging & Formats",
+    "specifications": "Technical Specifications",
+    "faq": "Frequently Asked Questions",
+    "howToStart": "How to Start Your Project",
+    "howToStartBody": "Tell us your intended use, destination and target format. We will confirm available formats, minimum order quantity and documentation, then prepare your quotation.",
+    "notFound": "Product not found."
+  },
+  "collections": {
+    "title": "Beauty Collections",
+    "subtitle": "Assortments built around real Moroccan beauty rituals.",
+    "viewProducts": "View products in this collection"
+  },
+  "rituals": {
+    "title": "Moroccan Beauty Rituals",
+    "subtitle": "How traditional products are actually used, together, within Moroccan beauty practice.",
+    "context": "Cultural Context",
+    "steps": "Typical Steps",
+    "precautions": "Precautions",
+    "relatedProducts": "Products Used in This Ritual"
+  },
+  "benefits": {
+    "title": "Product Benefits",
+    "subtitle": "What our products are genuinely suited for, organized by care category — without unsupported medical or whitening claims.",
+    "skinCare": "Skin Care",
+    "hairCare": "Hair Care",
+    "bodyCare": "Body Care",
+    "cleansing": "Traditional Cleansing",
+    "exfoliation": "Mechanical Exfoliation",
+    "colourFragrance": "Colour & Fragrance"
+  },
+  "wholesale": {
+    "title": "Wholesale",
+    "subtitle": "Bulk and retail-ready supply for distributors, retailers, spas and salons.",
+    "assortments": "Product Assortments",
+    "formats": "Purchasing Formats",
+    "moq": "Minimum Order Quantities",
+    "packaging": "Packaging",
+    "documentation": "Documentation",
+    "samples": "Samples",
+    "process": "Quotation Process",
+    "destination": "Destination Requirements",
+    "cta": "Request a Wholesale Quote",
+    "intro": "We supply traditional Moroccan beauty products in bulk and retail-ready formats to distributors, retailers, spas, salons and hotels. Every quotation is built around your actual destination, format and quantity requirements rather than a single fixed price list.",
+    "assortmentsBody": "Mix and match across our natural oils, traditional powders, hammam accessories and floral waters to build an assortment suited to your customers, rather than ordering a single product line.",
+    "formatsBody": "Bulk containers for spas and hammams that decant their own products; retail-ready packaging for boutiques and online stores. Confirmed per product.",
+    "moqBody": "Minimum order quantities vary by product, format and destination and are confirmed in your quotation — we do not apply one blanket MOQ across every product.",
+    "packagingBody": "Standard and custom packaging options are confirmed per product and order size.",
+    "documentationBody": "Technical data sheets, certificates of analysis and safety documentation are provided where available; we state plainly when a document is not yet available for a given product.",
+    "samplesBody": "Sample availability and cost are confirmed per product on request.",
+    "processBody": "Tell us your products of interest, formats, quantities and destination. We confirm availability, documentation and lead time, then issue your quotation.",
+    "destinationBody": "Shipping method, documentation and any import requirements are confirmed based on your destination country."
+  },
+  "privateLabel": {
+    "title": "Private Label",
+    "subtitle": "Build a heritage-inspired Moroccan beauty collection under your own brand.",
+    "selection": "Product Selection",
+    "packaging": "Packaging Options",
+    "labeling": "Label Customization",
+    "samples": "Available Samples",
+    "documentation": "Product Documentation",
+    "planning": "Project Planning",
+    "process": "Quotation Process",
+    "faq": "Frequently Asked Questions",
+    "relationNote": "Private label services for this website are coordinated through the same company operating moroccanorganica.com. Where a project overlaps with our dedicated private label site, we will say so plainly rather than presenting it as a separate, unrelated service.",
+    "cta": "Start a Private Label Project",
+    "intro": "Build a heritage-inspired Moroccan beauty collection under your own brand. We confirm what is genuinely available for each product — formulation, packaging and labeling — rather than promising a uniform private label program across the entire catalog.",
+    "selectionBody": "Choose from our verified product catalog; we will tell you honestly if a product is not yet suited to private-label development.",
+    "packagingBody": "Available containers, closures and materials are confirmed per product.",
+    "labelingBody": "Custom label design and application are available; artwork requirements are confirmed at project start.",
+    "samplesBody": "Pre-production samples are available for most private-label projects; cost and lead time confirmed on request.",
+    "documentationBody": "INCI declarations, technical data sheets and any applicable certification documents are supplied with your project, where available.",
+    "planningBody": "We recommend starting with a short discovery call or written brief covering your target market, desired positioning and timeline.",
+    "processBody": "Selection, sampling, label approval, production and shipping — each stage confirmed in writing before you commit to the next."
+  },
+  "about": {
+    "title": "About Moroccan Souk Cosmetics",
+    "subtitle": "Authentic Moroccan beauty heritage, presented honestly.",
+    "intro": "Moroccan Souk Cosmetics specializes in authentic traditional Moroccan beauty products — natural oils, traditional powders, hammam accessories and floral waters — for professional buyers building their own beauty collections.",
+    "identityBody": "This website is operated by Moroccan Organica, based in Marrakech, Morocco. We state this relationship plainly rather than presenting MoroccanSoukCosmetics.com as an unrelated, independent company.",
+    "approachBody": "We document what we know and say clearly what remains unverified, rather than filling gaps with invented history, founders or statistics. Claims shown elsewhere on this site — such as years of experience or countries served — are marked where they have not yet been independently confirmed.",
+    "sourcingBody": "Products are sourced from Moroccan producers and cooperatives. We are working to document the specific sourcing relationship for each product and will publish this detail as it is confirmed.",
+    "qualityBody": "We provide the documentation we genuinely hold — technical data sheets, certificates of analysis where available — and we do not display certification logos without a verified, current certificate covering the specific product shown."
+  },
+  "blog": {
+    "title": "The Beauty Journal",
+    "subtitle": "Original guides on traditional Moroccan beauty products and collections.",
+    "publishedOn": "Published"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Tell us about your project and we will get back to you with a quotation.",
+    "formName": "Full name",
+    "formEmail": "Email",
+    "formCompany": "Company",
+    "formCountry": "Destination country",
+    "formProducts": "Selected products",
+    "formPackaging": "Packaging preference",
+    "formMessage": "Project details",
+    "formSubmit": "Send Inquiry",
+    "formSending": "Sending…",
+    "formSuccess": "Thank you — your inquiry has been sent. We will reply as soon as possible.",
+    "formUnavailable": "Online form submission is not yet configured for this site. Please reach us directly by email or WhatsApp below, and we will respond personally.",
+    "directContact": "Direct Contact",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "address": "Address"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Are these products genuinely traditional Moroccan products?",
+        "a": "Yes — our catalog is built around ingredients and accessories with an established place in Moroccan beauty practice. We document cultural context honestly rather than inventing stories."
+      },
+      {
+        "q": "Do you offer private label services?",
+        "a": "Yes, for most products in our catalog. Availability, minimum order quantity and packaging options are confirmed per product."
+      },
+      {
+        "q": "What is your minimum order quantity?",
+        "a": "MOQ varies by product and format. We confirm this in your quotation rather than applying one fixed number across the catalog."
+      },
+      {
+        "q": "Do you ship internationally?",
+        "a": "Yes. Shipping method and any destination-specific documentation are confirmed based on your delivery country."
+      },
+      {
+        "q": "How do I request a quotation or catalog?",
+        "a": "Use the contact form, email or WhatsApp link on our Contact page. Tell us the products, formats and quantities you are interested in."
+      }
+    ]
+  },
+  "legal": {
+    "privacyTitle": "Privacy Policy",
+    "termsTitle": "Terms and Conditions",
+    "placeholderNotice": "This page reflects currently confirmed company information. It will be reviewed and finalized by the site owner before this website is indexed publicly.",
+    "privacyBody": [
+      "This Privacy Policy explains what information Moroccan Souk Cosmetics collects through this website and how it is used.",
+      "Contact form submissions: when you submit an inquiry, the information you provide (name, email, company, message and any products selected) is used solely to respond to your request and is sent to our order-handling email address.",
+      "We do not sell personal information to third parties.",
+      "This page will be reviewed and finalized by the site owner, with legal advice where appropriate, before this website is indexed publicly."
+    ],
+    "termsBody": [
+      "These Terms and Conditions govern your use of this website.",
+      "Product information, specifications and availability on this site are provided for informational purposes and are confirmed in writing at the time of quotation.",
+      "We do not guarantee pricing, availability or delivery times stated outside of a written quotation.",
+      "This page will be reviewed and finalized by the site owner, with legal advice where appropriate, before this website is indexed publicly."
+    ]
+  },
+  "collectionBuilder": {
+    "title": "Build Your Moroccan Beauty Collection",
+    "subtitle": "Select products, choose a format and quantity for each, add project notes, and request one combined quotation.",
+    "empty": "Your collection is empty. Browse our products and add items to get started.",
+    "quantity": "Quantity",
+    "format": "Format",
+    "notes": "Project notes",
+    "notesPlaceholder": "Tell us about your intended use, target market or any special requirements.",
+    "country": "Destination country",
+    "suggested": "Suggested Collections",
+    "requestQuote": "Request a Combined Quotation",
+    "clear": "Clear Collection"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "body": "The page you are looking for does not exist or may have moved.",
+    "cta": "Return Home"
+  }
+}

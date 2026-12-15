@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Color system — warm, natural, editorial (per spec section 9) */
+  --color-ivory: #f7f4ed;
+  --color-olive: #333d32;
+  --color-olive-dark: #242b23;
+  --color-terracotta: #a85f45;
+  --color-terracotta-dark: #8a4b35;
+  --color-sand: #e9e1d4;
+  --color-sand-dark: #ddd2bd;
+  --color-ink: #252722;
+  --color-ink-soft: #66645e;
+  --color-line: #ddd6c7;
+  --color-white: #ffffff;
+
+  --font-sans: "DM Sans", "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "DM Sans", "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-arabic: "IBM Plex Sans Arabic", "Noto Sans Arabic", "Segoe UI", ui-sans-serif, sans-serif;
+
+  --breakpoint-xs: 23rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-arabic), var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display), var(--font-sans), serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background: var(--color-terracotta);
+  color: var(--color-ivory);
+}
+
+.container-site {
+  width: 100%;
+  max-width: 84rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .container-site {
+    padding-inline: 2rem;
+  }
+}

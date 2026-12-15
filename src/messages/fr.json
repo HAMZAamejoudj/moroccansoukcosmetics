@@ -1,0 +1,295 @@
+{
+  "meta": {
+    "siteName": "Moroccan Souk Cosmetics",
+    "defaultTitle": "Moroccan Souk Cosmetics | Patrimoine Beauté Marocain Authentique",
+    "defaultDescription": "Découvrez les cosmétiques traditionnels marocains authentiques, les rituels beauté et les collections inspirées du patrimoine pour acheteurs professionnels et détaillants."
+  },
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "collections": "Collections",
+    "rituals": "Rituels Beauté",
+    "benefits": "Bienfaits",
+    "wholesale": "Gros",
+    "privateLabel": "Marque Privée",
+    "blog": "Journal",
+    "about": "À Propos",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "search": "Rechercher",
+    "requestQuote": "Demander un Devis",
+    "myCollection": "Ma Collection",
+    "menu": "Menu",
+    "close": "Fermer",
+    "language": "Langue"
+  },
+  "footer": {
+    "about": "Moroccan Souk Cosmetics est spécialisé dans les produits de beauté marocains traditionnels authentiques pour acheteurs professionnels, détaillants et créateurs de marque.",
+    "categories": "Catégories",
+    "company": "Entreprise",
+    "legal": "Mentions Légales",
+    "contact": "Contact",
+    "operatedBy": "Exploité par Moroccan Organica, Marrakech, Maroc.",
+    "rightsReserved": "Tous droits réservés.",
+    "tagline": "Façonné avec tradition au Maroc."
+  },
+  "common": {
+    "viewDetails": "Voir les Détails",
+    "requestQuote": "Demander un Devis",
+    "addToCollection": "Ajouter à la Collection",
+    "removeFromCollection": "Retirer",
+    "readMore": "Lire la Suite",
+    "viewAll": "Voir Tout",
+    "exploreProducts": "Découvrir Nos Produits",
+    "discoverRituals": "Découvrir les Rituels Beauté Marocains",
+    "moq": "Quantité Minimale",
+    "onRequest": "Sur demande",
+    "confirmedInQuotation": "Confirmé avec votre devis",
+    "relatedProducts": "Produits Complémentaires",
+    "relatedRituals": "Rituels Beauté Associés",
+    "relatedArticles": "Articles Associés",
+    "privateLabelAvailable": "Marque privée disponible",
+    "formats": "Formats disponibles",
+    "backToProducts": "Retour à tous les produits",
+    "backToBlog": "Retour au journal",
+    "noResults": "Aucun produit ne correspond à votre recherche.",
+    "loading": "Chargement…"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "100% Beauté Marocaine Naturelle",
+      "title": "Découvrez l'Art de la Beauté Marocaine",
+      "subtitle": "Explorez les cosmétiques traditionnels marocains, les ingrédients naturels et les rituels beauté intemporels pour des collections modernes.",
+      "ctaPrimary": "Découvrir Nos Produits",
+      "ctaSecondary": "Découvrir les Rituels Beauté Marocains"
+    },
+    "collectionsSection": {
+      "title": "Découvrez Nos Collections",
+      "subtitle": "Des assortiments élaborés autour de véritables rituels beauté marocains, et non des lots de produits arbitraires."
+    },
+    "featuredSection": {
+      "title": "Produits en Vedette",
+      "subtitle": "Une sélection de notre catalogue beauté marocain traditionnel."
+    },
+    "ritualsSection": {
+      "title": "Découvrez les Rituels Beauté Marocains",
+      "subtitle": "Comment les produits traditionnels s'articulent entre eux dans la pratique beauté marocaine réelle.",
+      "cta": "Découvrir le rituel"
+    },
+    "heritageSection": {
+      "title": "Patrimoine Beauté Marocain",
+      "body": "Nombre des ingrédients de ce catalogue — huile d'argan, eau de rose, argile Ghassoul, savon noir — occupent une place ancienne dans la pratique beauté marocaine quotidienne et rituelle, des coopératives féminines de la région arganière du Souss-Massa aux hammams présents dans chaque ville marocaine. Nous présentons ce contexte avec exactitude, sans inventer de dates, de fondateurs ou d'histoires invérifiables."
+    },
+    "builderSection": {
+      "title": "Créez Votre Collection Beauté Marocaine",
+      "subtitle": "Sélectionnez des produits, choisissez formats et quantités, et demandez un devis groupé.",
+      "cta": "Commencer"
+    },
+    "wholesaleSection": {
+      "title": "Vente en Gros Professionnelle",
+      "body": "Formats en vrac et prêts-à-vendre pour distributeurs, détaillants, spas et salons, avec quantités minimales confirmées par produit.",
+      "cta": "Voir les Détails de Gros"
+    },
+    "privateLabelSection": {
+      "title": "Marque Privée",
+      "body": "Construisez une collection beauté inspirée du patrimoine sous votre propre marque, avec options de conditionnement et d'étiquetage confirmées par produit.",
+      "cta": "Découvrir la Marque Privée"
+    },
+    "qualitySection": {
+      "title": "Qualité et Authenticité",
+      "body": "Nous documentons honnêtement l'identité, l'origine et les certifications disponibles des produits — et indiquons clairement lorsqu'un élément n'est pas encore confirmé, plutôt que d'afficher des allégations invérifiables."
+    },
+    "blogSection": {
+      "title": "Le Journal Beauté",
+      "subtitle": "Guides originaux sur les produits beauté marocains traditionnels et leur utilisation.",
+      "cta": "Voir Tous les Articles"
+    },
+    "finalCta": {
+      "title": "Discutons de Votre Collection Beauté Marocaine",
+      "body": "Que vous ayez besoin d'un approvisionnement en vrac, de produits prêts-à-vendre ou d'un projet de marque privée, nous sommes prêts à vous accompagner.",
+      "ctaPrimary": "Nous Contacter",
+      "ctaSecondary": "Demander un Devis"
+    }
+  },
+  "products": {
+    "title": "Nos Produits",
+    "subtitle": "Produits beauté marocains traditionnels pour acheteurs professionnels.",
+    "searchPlaceholder": "Rechercher des produits…",
+    "allCategories": "Toutes les Catégories",
+    "category": "Catégorie",
+    "productCount": "{count} produits"
+  },
+  "productDetail": {
+    "overview": "Présentation du Produit",
+    "culturalContext": "Contexte Marocain",
+    "composition": "Composition et Caractéristiques",
+    "applications": "Applications Cosmétiques et Professionnelles",
+    "usage": "Usage et Précautions",
+    "packaging": "Conditionnement et Formats",
+    "specifications": "Spécifications Techniques",
+    "faq": "Questions Fréquentes",
+    "howToStart": "Comment Démarrer Votre Projet",
+    "howToStartBody": "Indiquez-nous votre usage prévu, votre destination et le format ciblé. Nous confirmerons les formats disponibles, la quantité minimale et la documentation, puis préparerons votre devis.",
+    "notFound": "Produit introuvable."
+  },
+  "collections": {
+    "title": "Collections Beauté",
+    "subtitle": "Des assortiments construits autour de véritables rituels beauté marocains.",
+    "viewProducts": "Voir les produits de cette collection"
+  },
+  "rituals": {
+    "title": "Rituels Beauté Marocains",
+    "subtitle": "Comment les produits traditionnels sont réellement utilisés, ensemble, dans la pratique beauté marocaine.",
+    "context": "Contexte Culturel",
+    "steps": "Étapes Habituelles",
+    "precautions": "Précautions",
+    "relatedProducts": "Produits Utilisés Dans Ce Rituel"
+  },
+  "benefits": {
+    "title": "Bienfaits des Produits",
+    "subtitle": "Ce à quoi nos produits sont réellement adaptés, organisé par catégorie de soin — sans allégations médicales ou blanchissantes infondées.",
+    "skinCare": "Soin de la Peau",
+    "hairCare": "Soin des Cheveux",
+    "bodyCare": "Soin du Corps",
+    "cleansing": "Nettoyage Traditionnel",
+    "exfoliation": "Exfoliation Mécanique",
+    "colourFragrance": "Couleur et Parfum"
+  },
+  "wholesale": {
+    "title": "Vente en Gros",
+    "subtitle": "Approvisionnement en vrac et prêt-à-vendre pour distributeurs, détaillants, spas et salons.",
+    "assortments": "Assortiments de Produits",
+    "formats": "Formats d'Achat",
+    "moq": "Quantités Minimales de Commande",
+    "packaging": "Conditionnement",
+    "documentation": "Documentation",
+    "samples": "Échantillons",
+    "process": "Processus de Devis",
+    "destination": "Exigences de Destination",
+    "cta": "Demander un Devis de Gros",
+    "intro": "Nous fournissons des produits de beauté marocains traditionnels en formats vrac et prêt-à-vendre aux distributeurs, détaillants, spas, salons et hôtels. Chaque devis est construit autour de votre destination, format et quantité réels plutôt qu'une grille tarifaire unique.",
+    "assortmentsBody": "Combinez nos huiles naturelles, poudres traditionnelles, accessoires de hammam et eaux florales pour construire un assortiment adapté à vos clients, plutôt que de commander une seule gamme.",
+    "formatsBody": "Contenants en vrac pour les spas et hammams qui reconditionnent eux-mêmes ; conditionnement prêt-à-vendre pour boutiques et sites en ligne. Confirmé par produit.",
+    "moqBody": "Les quantités minimales varient selon le produit, le format et la destination et sont confirmées dans votre devis — nous n'appliquons pas une quantité minimale unique à tout le catalogue.",
+    "packagingBody": "Options de conditionnement standard et personnalisé confirmées par produit et taille de commande.",
+    "documentationBody": "Fiches techniques, certificats d'analyse et documentation de sécurité fournis lorsqu'ils sont disponibles ; nous indiquons clairement lorsqu'un document n'est pas encore disponible pour un produit donné.",
+    "samplesBody": "Disponibilité et coût des échantillons confirmés par produit sur demande.",
+    "processBody": "Indiquez-nous les produits, formats, quantités et destination qui vous intéressent. Nous confirmons disponibilité, documentation et délai, puis établissons votre devis.",
+    "destinationBody": "Méthode d'expédition, documentation et exigences d'importation éventuelles confirmées selon votre pays de destination."
+  },
+  "privateLabel": {
+    "title": "Marque Privée",
+    "subtitle": "Construisez une collection beauté marocaine inspirée du patrimoine sous votre propre marque.",
+    "selection": "Sélection des Produits",
+    "packaging": "Options de Conditionnement",
+    "labeling": "Personnalisation des Étiquettes",
+    "samples": "Échantillons Disponibles",
+    "documentation": "Documentation Produit",
+    "planning": "Planification du Projet",
+    "process": "Processus de Devis",
+    "faq": "Questions Fréquentes",
+    "relationNote": "Les services de marque privée de ce site sont coordonnés par la même entreprise qui exploite moroccanorganica.com. Lorsque un projet recoupe notre site dédié à la marque privée, nous le mentionnerons clairement plutôt que de le présenter comme un service distinct et sans lien.",
+    "cta": "Démarrer un Projet de Marque Privée",
+    "intro": "Construisez une collection beauté inspirée du patrimoine marocain sous votre propre marque. Nous confirmons ce qui est réellement disponible pour chaque produit — formulation, conditionnement et étiquetage — plutôt que de promettre un programme de marque privée uniforme sur tout le catalogue.",
+    "selectionBody": "Choisissez parmi notre catalogue de produits vérifiés ; nous vous indiquerons honnêtement si un produit n'est pas encore adapté au développement en marque privée.",
+    "packagingBody": "Contenants, fermetures et matériaux disponibles confirmés par produit.",
+    "labelingBody": "Conception et pose d'étiquettes personnalisées disponibles ; exigences graphiques confirmées au démarrage du projet.",
+    "samplesBody": "Échantillons de pré-production disponibles pour la plupart des projets de marque privée ; coût et délai confirmés sur demande.",
+    "documentationBody": "Déclarations INCI, fiches techniques et documents de certification applicables fournis avec votre projet, lorsque disponibles.",
+    "planningBody": "Nous recommandons de commencer par un bref appel de découverte ou un cahier des charges écrit couvrant votre marché cible, positionnement souhaité et calendrier.",
+    "processBody": "Sélection, échantillonnage, validation des étiquettes, production et expédition — chaque étape confirmée par écrit avant de passer à la suivante."
+  },
+  "about": {
+    "title": "À Propos de Moroccan Souk Cosmetics",
+    "subtitle": "Un patrimoine beauté marocain authentique, présenté honnêtement.",
+    "intro": "Moroccan Souk Cosmetics est spécialisé dans les produits de beauté marocains traditionnels authentiques — huiles naturelles, poudres traditionnelles, accessoires de hammam et eaux florales — pour les acheteurs professionnels construisant leurs propres collections beauté.",
+    "identityBody": "Ce site est exploité par Moroccan Organica, basée à Marrakech, Maroc. Nous indiquons clairement cette relation plutôt que de présenter MoroccanSoukCosmetics.com comme une entreprise indépendante sans lien.",
+    "approachBody": "Nous documentons ce que nous savons et indiquons clairement ce qui reste à vérifier, plutôt que de combler les lacunes par une histoire, des fondateurs ou des statistiques inventés. Les allégations présentées ailleurs sur ce site — telles que les années d'expérience ou les pays desservis — sont signalées lorsqu'elles n'ont pas encore été confirmées de manière indépendante.",
+    "sourcingBody": "Les produits sont sourcés auprès de producteurs et coopératives marocains. Nous travaillons à documenter la relation d'approvisionnement spécifique à chaque produit et publierons ce détail au fur et à mesure de sa confirmation.",
+    "qualityBody": "Nous fournissons la documentation que nous détenons réellement — fiches techniques, certificats d'analyse lorsque disponibles — et n'affichons aucun logo de certification sans certificat vérifié et à jour couvrant le produit spécifique présenté."
+  },
+  "blog": {
+    "title": "Le Journal Beauté",
+    "subtitle": "Guides originaux sur les produits et collections beauté marocains traditionnels.",
+    "publishedOn": "Publié le"
+  },
+  "contact": {
+    "title": "Nous Contacter",
+    "subtitle": "Parlez-nous de votre projet, nous reviendrons vers vous avec un devis.",
+    "formName": "Nom complet",
+    "formEmail": "Email",
+    "formCompany": "Entreprise",
+    "formCountry": "Pays de destination",
+    "formProducts": "Produits sélectionnés",
+    "formPackaging": "Préférence de conditionnement",
+    "formMessage": "Détails du projet",
+    "formSubmit": "Envoyer la Demande",
+    "formSending": "Envoi…",
+    "formSuccess": "Merci — votre demande a été envoyée. Nous répondrons dans les plus brefs délais.",
+    "formUnavailable": "L'envoi de formulaire en ligne n'est pas encore configuré pour ce site. Merci de nous contacter directement par email ou WhatsApp ci-dessous ; nous vous répondrons personnellement.",
+    "directContact": "Contact Direct",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "address": "Adresse"
+  },
+  "faq": {
+    "title": "Questions Fréquentes",
+    "items": [
+      {
+        "q": "Ces produits sont-ils réellement traditionnels marocains ?",
+        "a": "Oui — notre catalogue est construit autour d'ingrédients et accessoires ayant une place établie dans la pratique beauté marocaine. Nous documentons le contexte culturel honnêtement plutôt que d'inventer des histoires."
+      },
+      {
+        "q": "Proposez-vous des services de marque privée ?",
+        "a": "Oui, pour la plupart des produits de notre catalogue. Disponibilité, quantité minimale et options de conditionnement confirmées par produit."
+      },
+      {
+        "q": "Quelle est votre quantité minimale de commande ?",
+        "a": "La quantité minimale varie selon le produit et le format. Nous la confirmons dans votre devis plutôt que d'appliquer un chiffre fixe unique à tout le catalogue."
+      },
+      {
+        "q": "Expédiez-vous à l'international ?",
+        "a": "Oui. Méthode d'expédition et documentation spécifique à la destination confirmées selon votre pays de livraison."
+      },
+      {
+        "q": "Comment demander un devis ou un catalogue ?",
+        "a": "Utilisez le formulaire de contact, l'email ou le lien WhatsApp de notre page Contact. Indiquez-nous les produits, formats et quantités qui vous intéressent."
+      }
+    ]
+  },
+  "legal": {
+    "privacyTitle": "Politique de Confidentialité",
+    "termsTitle": "Conditions Générales",
+    "placeholderNotice": "Cette page reflète les informations actuellement confirmées de l'entreprise. Elle sera révisée et finalisée par le propriétaire du site avant son indexation publique.",
+    "privacyBody": [
+      "Cette politique de confidentialité explique quelles informations Moroccan Souk Cosmetics collecte via ce site et comment elles sont utilisées.",
+      "Soumissions du formulaire de contact : lorsque vous soumettez une demande, les informations fournies (nom, email, entreprise, message et produits sélectionnés) sont utilisées uniquement pour répondre à votre demande et sont envoyées à notre adresse email de gestion des commandes.",
+      "Nous ne vendons pas d'informations personnelles à des tiers.",
+      "Cette page sera révisée et finalisée par le propriétaire du site, avec un avis juridique le cas échéant, avant l'indexation publique de ce site."
+    ],
+    "termsBody": [
+      "Ces conditions générales régissent votre utilisation de ce site.",
+      "Les informations, spécifications et disponibilités des produits sur ce site sont fournies à titre informatif et sont confirmées par écrit au moment du devis.",
+      "Nous ne garantissons pas les prix, disponibilités ou délais de livraison indiqués en dehors d'un devis écrit.",
+      "Cette page sera révisée et finalisée par le propriétaire du site, avec un avis juridique le cas échéant, avant l'indexation publique de ce site."
+    ]
+  },
+  "collectionBuilder": {
+    "title": "Créez Votre Collection Beauté Marocaine",
+    "subtitle": "Sélectionnez des produits, choisissez un format et une quantité pour chacun, ajoutez des notes de projet, et demandez un devis groupé.",
+    "empty": "Votre collection est vide. Parcourez nos produits et ajoutez des articles pour commencer.",
+    "quantity": "Quantité",
+    "format": "Format",
+    "notes": "Notes de projet",
+    "notesPlaceholder": "Parlez-nous de votre usage prévu, de votre marché cible ou de toute exigence particulière.",
+    "country": "Pays de destination",
+    "suggested": "Collections Suggérées",
+    "requestQuote": "Demander un Devis Groupé",
+    "clear": "Vider la Collection"
+  },
+  "notFound": {
+    "title": "Page Introuvable",
+    "body": "La page que vous recherchez n'existe pas ou a peut-être été déplacée.",
+    "cta": "Retour à l'Accueil"
+  }
+}
