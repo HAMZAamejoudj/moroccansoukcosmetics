@@ -45,9 +45,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 slug={c.slug}
                 className="mb-4 h-12 w-12 text-(--color-olive) transition-transform duration-300 group-hover:scale-105"
               />
-              <h3 className="font-display text-2xl font-semibold text-(--color-olive)">
+              <p className="font-display text-2xl font-semibold text-(--color-olive)">
                 {loc(c.name, locale)}
-              </h3>
+              </p>
               <p className="mt-2 max-w-md text-sm text-(--color-ink-soft)">{loc(c.description, locale)}</p>
               <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-(--color-terracotta)">
                 {common("viewAll")} <ArrowRight size={14} />
@@ -99,7 +99,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   />
                 </div>
                 <div>
-                  <h3 className="font-display text-xl font-semibold text-(--color-olive)">{loc(r.name, locale)}</h3>
+                  <p className="font-display text-xl font-semibold text-(--color-olive)">{loc(r.name, locale)}</p>
                   <p className="mt-2 text-sm text-(--color-ink-soft)">{loc(r.summary, locale)}</p>
                   <span className="mt-4 inline-block text-sm font-medium text-(--color-terracotta)">
                     {t("ritualsSection.cta")} →
@@ -193,7 +193,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   />
                 </div>
                 <div className="p-6">
-                  <h3 className="font-display text-lg font-semibold text-(--color-ink)">{loc(post.title, locale)}</h3>
+                  <p className="font-display text-lg font-semibold text-(--color-ink)">{loc(post.title, locale)}</p>
                   <p className="mt-2 line-clamp-3 text-sm text-(--color-ink-soft)">{loc(post.excerpt, locale)}</p>
                 </div>
               </Link>
