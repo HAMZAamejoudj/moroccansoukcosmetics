@@ -56,15 +56,85 @@ export async function Footer({ locale }: { locale: Locale }) {
           <p className="text-sm font-semibold text-(--color-ink)">{t("contact")}</p>
           <ul className="mt-3 space-y-2 text-sm text-(--color-ink-soft)">
             <li><a href={`mailto:${CONTACT.email}`} className="hover:text-(--color-terracotta)">{CONTACT.email}</a></li>
-            <li><a href={`https://wa.me/${CONTACT.whatsapp.replace("+", "")}`} className="hover:text-(--color-terracotta)">WhatsApp</a></li>
+            <li><a href={`https://wa.me/212${CONTACT.whatsapp.replace(/^0/, "")}`} target="_blank" rel="noopener noreferrer" className="hover:text-(--color-terracotta)">WhatsApp: {CONTACT.whatsapp}</a></li>
             <li>{CONTACT.address}</li>
+            <li>Mon – Sat, 09:00 – 18:00</li>
+            <li>MOQ: From 50 pieces · ECOCERT &amp; 100% Organic</li>
           </ul>
         </div>
       </div>
 
       <div className="border-t border-(--color-line)">
+        <div className="container-site grid gap-6 py-8 md:grid-cols-2">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wider text-(--color-olive)">
+              Shipping Partners
+            </p>
+            <div className="mt-3 flex flex-wrap items-center gap-3">
+              {[
+                { name: "Aramex", src: "/images/partners/aramex.webp", dark: false },
+                { name: "Chronopost", src: "/images/partners/chronopost.webp", dark: false },
+                { name: "DHL", src: "/images/partners/dhl.webp", dark: false },
+                { name: "EMS", src: "/images/partners/ems.webp", dark: false },
+                { name: "FedEx", src: "/images/partners/fedex.webp", dark: true },
+                { name: "TNT", src: "/images/partners/tnt.webp", dark: false },
+                { name: "UPS", src: "/images/partners/ups.svg", dark: false },
+              ].map((partner) => (
+                <span
+                  key={partner.name}
+                  className={`flex h-12 items-center justify-center rounded-xl border px-3.5 py-2 shadow-xs ${
+                    partner.dark
+                      ? "border-(--color-olive-dark)/40 bg-(--color-olive)"
+                      : "border-(--color-line) bg-(--color-white)"
+                  }`}
+                >
+                  <img
+                    src={partner.src}
+                    alt={partner.name}
+                    className="h-7 w-auto object-contain"
+                    loading="lazy"
+                  />
+                </span>
+              ))}
+            </div>
+          </div>
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wider text-(--color-olive)">
+              Payment Methods
+            </p>
+            <div className="mt-3 flex flex-wrap items-center gap-3">
+              {[
+                { name: "Stripe", src: "/images/partners/stripe.svg", dark: false, big: false },
+                { name: "Western Union", src: "/images/partners/western-union.webp", dark: false, big: true },
+                { name: "MoneyGram", src: "/images/partners/moneygram.webp", dark: true, big: false },
+                { name: "Attijari Bank", src: "/images/partners/attijari.webp", dark: true, big: false },
+                { name: "Wise", src: "/images/partners/wise.webp", dark: true, big: true },
+                { name: "Credit Card", src: "/images/partners/credit-card.webp", dark: false, big: false },
+              ].map((method) => (
+                <span
+                  key={method.name}
+                  className={`flex h-12 items-center justify-center overflow-hidden rounded-xl border px-3.5 py-2 shadow-xs ${
+                    method.dark
+                      ? "border-(--color-olive-dark)/40 bg-(--color-olive)"
+                      : "border-(--color-line) bg-(--color-white)"
+                  }`}
+                >
+                  <img
+                    src={method.src}
+                    alt={method.name}
+                    className={`w-auto object-contain ${method.big ? "h-10 scale-125" : "h-7"}`}
+                    loading="lazy"
+                  />
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="border-t border-(--color-line)">
         <div className="container-site flex flex-col items-center justify-between gap-2 py-6 text-xs text-(--color-ink-soft) md:flex-row">
-          <p>© {year} Moroccan Souk Cosmetics. {t("rightsReserved")} {t("operatedBy")}</p>
+          <p>© {year} Moroccan Souk Cosmetics. {t("rightsReserved")}</p>
           <p>{t("tagline")}</p>
         </div>
       </div>

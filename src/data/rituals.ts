@@ -99,7 +99,7 @@ export const rituals: Ritual[] = [
   },
   {
     slug: "colour-cosmetics-ritual",
-    image: "/images/rituals/colour-cosmetics-ritual.webp",
+    image: "/images/products/aker-fassi-powder.webp",
     imageAlt: { en: "Close-up of natural Aker Fassi powder", fr: "Gros plan sur la poudre naturelle d'Aker Fassi", ar: "لقطة مقربة لمسحوق عكر فاسي الطبيعي" },
     name: { en: "Traditional Colour & Fragrance", fr: "Couleur et Parfum Traditionnels", ar: "اللون والعطر التقليديان" },
     summary: {

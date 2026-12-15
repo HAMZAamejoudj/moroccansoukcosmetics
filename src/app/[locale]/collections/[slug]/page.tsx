@@ -35,18 +35,22 @@ export default async function CollectionDetailPage({
 
   return (
     <div className="container-site py-16">
-      <div className="relative mb-10 aspect-[21/9] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
-        <Image
-          src={collection.image}
-          alt={loc(collection.imageAlt, locale)}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
+      <div className="grid items-center gap-8 md:grid-cols-2">
+        <div>
+          <h1 className="text-4xl font-semibold">{loc(collection.name, locale)}</h1>
+          <p className="mt-3 text-(--color-ink-soft)">{loc(collection.description, locale)}</p>
+        </div>
+        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
+          <Image
+            src={collection.image}
+            alt={loc(collection.imageAlt, locale)}
+            fill
+            priority
+            sizes="(min-width: 768px) 50vw, 100vw"
+            className="object-cover"
+          />
+        </div>
       </div>
-      <h1 className="text-4xl font-semibold">{loc(collection.name, locale)}</h1>
-      <p className="mt-3 max-w-2xl text-(--color-ink-soft)">{loc(collection.description, locale)}</p>
       <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {productList.map((p) => p && <ProductCardClient key={p.slug} product={p} locale={locale} />)}
       </div>

@@ -37,6 +37,22 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
               <dt className="text-(--color-ink-soft)">{t("address")}</dt>
               <dd className="font-medium text-(--color-ink)">{CONTACT.address}</dd>
             </div>
+            <div>
+              <dt className="text-(--color-ink-soft)">Business Hours</dt>
+              <dd className="font-medium text-(--color-ink)">Mon – Sat, 09:00 – 18:00 (GMT+1)</dd>
+            </div>
+            <div>
+              <dt className="text-(--color-ink-soft)">Minimum Order (MOQ)</dt>
+              <dd className="font-medium text-(--color-ink)">From 50 pieces and up</dd>
+            </div>
+            <div>
+              <dt className="text-(--color-ink-soft)">Certifications</dt>
+              <dd className="font-medium text-(--color-ink)">ECOCERT, 100% Organic</dd>
+            </div>
+            <div>
+              <dt className="text-(--color-ink-soft)">Shipping</dt>
+              <dd className="font-medium text-(--color-ink)">Worldwide export from Marrakech, Morocco</dd>
+            </div>
           </dl>
         </div>
       </div>

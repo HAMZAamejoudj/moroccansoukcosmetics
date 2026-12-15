@@ -21,22 +21,44 @@ export async function Header({ locale }: { locale: Locale }) {
   ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-black/10 bg-(--color-olive) shadow-sm">
-      <div className="container-site flex h-20 items-center justify-between gap-4" style={{ perspective: "800px" }}>
-        <Link
-          href="/"
-          className="shrink-0 transition-transform duration-300 ease-out will-change-transform hover:[transform:rotateY(6deg)_rotateX(2deg)_scale(1.03)]"
-          aria-label="Moroccan Souk Cosmetics — home"
-        >
-          <Image
-            src="/images/logo.png"
-            alt="Moroccan Souk Cosmetics"
-            width={1135}
-            height={349}
-            priority
-            className="h-10 w-auto drop-shadow-[0_6px_10px_rgba(0,0,0,0.35)] md:h-12"
-          />
-        </Link>
+    <header className="sticky top-0 z-40 overflow-x-clip bg-(--color-olive)">
+      <div className="container-site relative z-10 flex h-20 items-center justify-between gap-4" style={{ perspective: "800px" }}>
+        {/* Logo inside ivory left-cap with smooth S-curve & gold accent */}
+        <div className="relative flex h-full shrink-0 items-center bg-(--color-ivory) ltr:pr-2 rtl:pl-2">
+          {/* Extend ivory background to the start viewport edge */}
+          <div aria-hidden className="pointer-events-none absolute inset-y-0 w-screen bg-(--color-ivory) ltr:right-full rtl:left-full" />
+          <Link
+            href="/"
+            className="relative z-10 shrink-0 transition-transform duration-300 ease-out will-change-transform hover:[transform:rotateY(6deg)_rotateX(2deg)_scale(1.03)]"
+            aria-label="Moroccan Souk Cosmetics — home"
+          >
+            <Image
+              src="/images/logo.png"
+              alt="Moroccan Souk Cosmetics"
+              width={1135}
+              height={349}
+              priority
+              className="h-10 w-auto md:h-12"
+            />
+          </Link>
+          <svg
+            aria-hidden
+            viewBox="0 0 64 80"
+            preserveAspectRatio="none"
+            className="pointer-events-none absolute inset-y-0 h-full w-14 shrink-0 ltr:left-[calc(100%-1px)] rtl:right-[calc(100%-1px)] rtl:-scale-x-100"
+          >
+            <path
+              d="M0 0 H56 C38 0, 26 80, 0 80 Z"
+              fill="var(--color-ivory)"
+            />
+            <path
+              d="M56 0 C38 0, 26 80, 0 80"
+              fill="none"
+              stroke="#d4b46a"
+              strokeWidth="3"
+            />
+          </svg>
+        </div>
 
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Main">
           {links.map((link) => (

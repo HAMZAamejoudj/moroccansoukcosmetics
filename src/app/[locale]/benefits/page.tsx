@@ -27,26 +27,31 @@ export default async function BenefitsPage({ params }: { params: Promise<{ local
 
   return (
     <div className="container-site py-16">
-      <div className="relative mb-10 aspect-[21/9] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
-        <Image
-          src="/images/site/benefits.webp"
-          alt="Range of Moroccan face masks and skincare jars"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
-      </div>
-      <div className="max-w-2xl">
-        <h1 className="text-4xl font-semibold">{t("title")}</h1>
-        <p className="mt-3 text-(--color-ink-soft)">{t("subtitle")}</p>
+      <div className="grid items-center gap-8 md:grid-cols-2">
+        <div>
+          <h1 className="text-4xl font-semibold">{t("title")}</h1>
+          <p className="mt-3 text-(--color-ink-soft)">{t("subtitle")}</p>
+        </div>
+        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
+          <Image
+            src="/images/site/benefits.webp"
+            alt="Range of Moroccan face masks and skincare jars"
+            fill
+            priority
+            sizes="(min-width: 768px) 50vw, 100vw"
+            className="object-cover"
+          />
+        </div>
       </div>
 
-      <div className="mt-12 space-y-14">
+      <div className="mt-12 space-y-10">
         {groups.map((group) => {
           const groupProducts = getRelatedProducts([...group.products]);
           return (
-            <section key={group.key}>
+            <section
+              key={group.key}
+              className="rounded-2xl border border-(--color-line)/70 bg-(--color-white)/60 p-6 md:p-8"
+            >
               <h2 className="text-2xl font-semibold text-(--color-olive)">{t(group.key)}</h2>
               <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {groupProducts.map((p) => p && <ProductCardClient key={p.slug} product={p} locale={locale} />)}

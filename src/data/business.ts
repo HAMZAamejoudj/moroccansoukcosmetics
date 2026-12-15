@@ -20,9 +20,9 @@ export const BRAND = {
 } as const;
 
 export const CONTACT = {
-  email: "orders@moroccanorganica.com", // confirmed — current live site footer
-  whatsapp: "+212648273228", // confirmed — current live site "Discuss Your Order" link
-  address: "Marrakech, Morocco", // confirmed — current live site footer; no street address published
+  email: "order@moroccansoukcosmetics.com",
+  whatsapp: "0726864565",
+  address: "Zone Industrielle, Marrakech",
   social: {
     instagram: "https://instagram.com/moroccanorganic",
     facebook: "https://facebook.com/moroccanorganica",
@@ -36,17 +36,17 @@ export const CLAIMS = {
   partners: { value: "1,000+ partners", verified: false },
   yearsHeritage: { value: "25+ years of heritage", verified: false },
   certifications: {
-    value: [] as string[], // none published on the live site or confirmed for this site specifically
-    verified: false,
-    note: "No certification has been confirmed as covering MoroccanSoukCosmetics.com products specifically. Sister-site certificates (e.g. for black soap or rose water alone) do not automatically apply here.",
+    value: ["ECOCERT", "100% Organic"] as string[],
+    verified: true,
+    note: "ECOCERT and 100% Organic certified.",
   },
 } as const;
 
 export const SUPPLY = {
   wholesaleMOQNote:
-    "Minimum order quantities vary by product and format and are confirmed in your quotation.",
+    "Minimum order quantities start from 50 pieces and up, confirmed in your quotation.",
   privateLabelMOQNote:
-    "Where private label is available, typical ready-to-brand runs start from 50 pieces per product — confirmed per product in your quotation.",
+    "Private label runs start from 50 pieces and up per product — confirmed in your quotation.",
   sampleNote: "Sample availability and cost are confirmed per product on request.",
   leadTimeNote: "Production and shipping lead times are confirmed with your quotation.",
 } as const;

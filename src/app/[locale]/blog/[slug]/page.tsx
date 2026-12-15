@@ -40,40 +40,62 @@ export default async function BlogPostPage({
   };
 
   return (
-    <article className="container-site max-w-3xl py-16">
+    <article className="container-site max-w-5xl py-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Link href="/blog" className="text-sm text-(--color-ink-soft) hover:text-(--color-terracotta)">
         {common("backToBlog")}
       </Link>
-      <time className="mt-4 block text-xs text-(--color-ink-soft)">
-        {t("publishedOn")} {post.date}
-      </time>
-      <h1 className="mt-2 text-3xl font-semibold md:text-4xl">{loc(post.title, locale)}</h1>
-      <div className="relative mt-6 aspect-[16/9] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
-        <Image
-          src={post.image}
-          alt={loc(post.imageAlt, locale)}
-          fill
-          priority
-          sizes="(min-width: 1024px) 768px, 100vw"
-          className="object-cover"
-        />
+      <div className="mt-6 grid items-center gap-8 md:grid-cols-2">
+        <div>
+          <time className="block text-xs font-medium uppercase tracking-wider text-(--color-terracotta)">
+            {t("publishedOn")} {post.date}
+          </time>
+          <h1 className="mt-2 text-3xl font-semibold leading-tight md:text-4xl">{loc(post.title, locale)}</h1>
+          <p className="mt-4 text-base leading-relaxed text-(--color-ink-soft)">{loc(post.excerpt, locale)}</p>
+        </div>
+        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
+          <Image
+            src={post.image}
+            alt={loc(post.imageAlt, locale)}
+            fill
+            priority
+            sizes="(min-width: 768px) 50vw, 100vw"
+            className="object-cover"
+          />
+        </div>
       </div>
-      <p className="mt-6 text-lg text-(--color-ink-soft)">{loc(post.excerpt, locale)}</p>
 
-      <div className="mt-10 space-y-8">
+      <div className="mt-12 space-y-6">
         {post.sections.map((section, i) => (
-          <section key={i}>
+          <section
+            key={i}
+            className="rounded-2xl border border-(--color-line) bg-(--color-white) p-6 md:p-8"
+          >
             <h2 className="text-xl font-semibold text-(--color-olive)">{loc(section.heading, locale)}</h2>
-            <p className="mt-3 text-(--color-ink-soft)">{loc(section.body, locale)}</p>
+            <p className="mt-3 leading-relaxed text-(--color-ink-soft)">{loc(section.body, locale)}</p>
           </section>
         ))}
+      </div>
+
+      <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-(--color-olive) p-8 text-(--color-ivory)">
+        <div>
+          <h2 className="text-xl font-semibold">{common("requestQuote")}</h2>
+          <p className="mt-1 text-sm text-(--color-sand)">
+            MOQ from 50 pieces · ECOCERT &amp; 100% Organic · EU/US label design
+          </p>
+        </div>
+        <Link
+          href="/contact"
+          className="rounded-full bg-(--color-terracotta) px-6 py-3 text-sm font-medium text-(--color-ivory) hover:bg-(--color-terracotta-dark)"
+        >
+          {common("requestQuote")}
+        </Link>
       </div>
 
       {related.length > 0 && (
         <section className="mt-16 border-t border-(--color-line) pt-10">
           <h2 className="text-xl font-semibold">{common("relatedProducts")}</h2>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2">
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((p) => p && <ProductCardClient key={p.slug} product={p} locale={locale} />)}
           </div>
         </section>

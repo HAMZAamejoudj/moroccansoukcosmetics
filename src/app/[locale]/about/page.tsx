@@ -18,22 +18,28 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
 
   return (
     <div className="container-site py-16">
-      <div className="max-w-2xl">
-        <h1 className="text-4xl font-semibold">{t("title")}</h1>
-        <p className="mt-4 text-lg text-(--color-ink-soft)">{t("intro")}</p>
+      <div className="grid items-center gap-8 md:grid-cols-2">
+        <div>
+          <h1 className="text-4xl font-semibold">{t("title")}</h1>
+          <p className="mt-4 text-lg leading-relaxed text-(--color-ink-soft)">{t("intro")}</p>
+        </div>
+        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
+          <Image
+            src="/images/rituals/facial-care-ritual.webp"
+            alt="Authentic Moroccan beauty ritual ingredients and natural skincare"
+            fill
+            priority
+            sizes="(min-width: 768px) 50vw, 100vw"
+            className="object-cover"
+          />
+        </div>
       </div>
-      <div className="relative mt-10 aspect-[21/9] overflow-hidden rounded-2xl bg-(--color-sand)">
-        <Image
-          src="/images/site/about.webp"
-          alt="Carved terracotta clay pieces used in traditional Moroccan craft"
-          fill
-          sizes="100vw"
-          className="object-cover"
-        />
-      </div>
-      <div className="mt-10 max-w-2xl space-y-6">
+
+      <div className="mt-14 grid gap-6 md:grid-cols-2">
         {paragraphs.map((key) => (
-          <p key={key} className="text-(--color-ink-soft)">{t(key)}</p>
+          <div key={key} className="rounded-2xl border border-(--color-line) bg-(--color-white) p-6">
+            <p className="leading-relaxed text-(--color-ink-soft)">{t(key)}</p>
+          </div>
         ))}
       </div>
     </div>

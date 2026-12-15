@@ -31,45 +31,48 @@ export default async function RitualDetailPage({
 
   return (
     <div className="container-site py-16">
-      <div className="relative mb-10 aspect-[21/9] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
-        <Image
-          src={ritual.image}
-          alt={loc(ritual.imageAlt, locale)}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
-      </div>
-      <h1 className="text-4xl font-semibold">{loc(ritual.name, locale)}</h1>
-      <p className="mt-3 max-w-2xl text-(--color-ink-soft)">{loc(ritual.summary, locale)}</p>
-
-      <div className="mt-10 grid gap-10 lg:grid-cols-[2fr_1fr]">
-        <div className="space-y-8">
-          <section>
-            <h2 className="text-xl font-semibold text-(--color-olive)">{t("context")}</h2>
-            <p className="mt-3 text-(--color-ink-soft)">{loc(ritual.context, locale)}</p>
-          </section>
-          <section>
-            <h2 className="text-xl font-semibold text-(--color-olive)">{t("steps")}</h2>
-            <ol className="mt-3 list-decimal space-y-2 pl-5 text-(--color-ink-soft)">
-              {ritual.steps.map((step, i) => (
-                <li key={i}>{loc(step, locale)}</li>
-              ))}
-            </ol>
-          </section>
-          <section>
-            <h2 className="text-xl font-semibold text-(--color-olive)">{t("precautions")}</h2>
-            <p className="mt-3 text-(--color-ink-soft)">{loc(ritual.precautions, locale)}</p>
-          </section>
+      <div className="grid items-center gap-8 md:grid-cols-2">
+        <div>
+          <h1 className="text-4xl font-semibold">{loc(ritual.name, locale)}</h1>
+          <p className="mt-3 text-(--color-ink-soft)">{loc(ritual.summary, locale)}</p>
         </div>
-        <aside>
-          <h2 className="text-lg font-semibold text-(--color-olive)">{t("relatedProducts")}</h2>
-          <div className="mt-4 space-y-4">
-            {productList.map((p) => p && <ProductCardClient key={p.slug} product={p} locale={locale} />)}
-          </div>
-        </aside>
+        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
+          <Image
+            src={ritual.image}
+            alt={loc(ritual.imageAlt, locale)}
+            fill
+            priority
+            sizes="(min-width: 768px) 50vw, 100vw"
+            className="object-cover"
+          />
+        </div>
       </div>
+
+      <div className="mt-10 max-w-3xl space-y-8">
+        <section>
+          <h2 className="text-xl font-semibold text-(--color-olive)">{t("context")}</h2>
+          <p className="mt-3 text-(--color-ink-soft)">{loc(ritual.context, locale)}</p>
+        </section>
+        <section>
+          <h2 className="text-xl font-semibold text-(--color-olive)">{t("steps")}</h2>
+          <ol className="mt-3 list-decimal space-y-2 pl-5 text-(--color-ink-soft)">
+            {ritual.steps.map((step, i) => (
+              <li key={i}>{loc(step, locale)}</li>
+            ))}
+          </ol>
+        </section>
+        <section>
+          <h2 className="text-xl font-semibold text-(--color-olive)">{t("precautions")}</h2>
+          <p className="mt-3 text-(--color-ink-soft)">{loc(ritual.precautions, locale)}</p>
+        </section>
+      </div>
+
+      <section className="mt-14">
+        <h2 className="text-2xl font-semibold text-(--color-olive)">{t("relatedProducts")}</h2>
+        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {productList.map((p) => p && <ProductCardClient key={p.slug} product={p} locale={locale} />)}
+        </div>
+      </section>
     </div>
   );
 }

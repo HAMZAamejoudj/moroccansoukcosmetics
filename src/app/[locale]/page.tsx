@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { products, collections, rituals, blogPosts, t as loc } from "@/lib/data";
 import Image from "next/image";
 import { ProductCard } from "@/components/ProductCard";
+import { CollectionIcon } from "@/components/CollectionIcon";
 import { HeroSlider, type HeroSlideContent } from "@/components/HeroSlider";
 import type { Locale } from "@/i18n/routing";
 
@@ -40,6 +41,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               href={`/collections/${c.slug}`}
               className="group relative flex min-h-56 flex-col justify-end overflow-hidden rounded-2xl border border-(--color-line) bg-(--color-sand) p-8"
             >
+              <CollectionIcon
+                slug={c.slug}
+                className="mb-4 h-12 w-12 text-(--color-olive) transition-transform duration-300 group-hover:scale-105"
+              />
               <h3 className="font-display text-2xl font-semibold text-(--color-olive)">
                 {loc(c.name, locale)}
               </h3>
@@ -80,14 +85,28 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           {rituals.map((r) => (
-            <Link key={r.slug} href={`/rituals/${r.slug}`} className="rounded-2xl border border-(--color-line) p-6 transition-colors hover:border-(--color-terracotta)">
-              <h3 className="font-display text-xl font-semibold text-(--color-olive)">{loc(r.name, locale)}</h3>
-              <p className="mt-2 text-sm text-(--color-ink-soft)">{loc(r.summary, locale)}</p>
-              <span className="mt-4 inline-block text-sm font-medium text-(--color-terracotta)">
-                {t("ritualsSection.cta")} →
-              </span>
-            </Link>
-          ))}
+              <Link
+                key={r.slug}
+                href={`/rituals/${r.slug}`}
+                className="group flex items-start gap-4 rounded-2xl border border-(--color-line) bg-(--color-white) p-6 transition-colors hover:border-(--color-terracotta)"
+              >
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-(--color-sand) p-2.5">
+                  <img
+                    src={`/images/rituals/icons/${r.slug}.png`}
+                    alt={loc(r.name, locale)}
+                    className="h-9 w-9 object-contain transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h3 className="font-display text-xl font-semibold text-(--color-olive)">{loc(r.name, locale)}</h3>
+                  <p className="mt-2 text-sm text-(--color-ink-soft)">{loc(r.summary, locale)}</p>
+                  <span className="mt-4 inline-block text-sm font-medium text-(--color-terracotta)">
+                    {t("ritualsSection.cta")} →
+                  </span>
+                </div>
+              </Link>
+            ))}
         </div>
       </section>
 
@@ -96,11 +115,11 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <div className="container-site grid gap-10 md:grid-cols-2 md:items-center">
           <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-(--color-olive-dark)">
             <Image
-              src="/images/site/heritage-home.webp"
-              alt="Fresh pink rose petals used in Moroccan rose water"
+              src="/images/site/about.webp"
+              alt="Moroccan Souk Cosmetics heritage and craftsmanship"
               fill
               sizes="(min-width: 768px) 50vw, 100vw"
-              className="object-cover"
+              className="object-cover scale-115"
             />
           </div>
           <div>
@@ -159,9 +178,24 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {blogPosts.slice(0, 3).map((post) => (
-              <Link key={post.slug} href={`/blog/${post.slug}`} className="rounded-2xl border border-(--color-line) bg-(--color-white) p-6 hover:border-(--color-terracotta)">
-                <h3 className="font-display text-lg font-semibold text-(--color-ink)">{loc(post.title, locale)}</h3>
-                <p className="mt-2 line-clamp-3 text-sm text-(--color-ink-soft)">{loc(post.excerpt, locale)}</p>
+              <Link
+                key={post.slug}
+                href={`/blog/${post.slug}`}
+                className="group overflow-hidden rounded-2xl border border-(--color-line) bg-(--color-white) transition-colors hover:border-(--color-terracotta)"
+              >
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-(--color-sand)">
+                  <Image
+                    src={post.image}
+                    alt={loc(post.imageAlt, locale)}
+                    fill
+                    sizes="(min-width: 768px) 33vw, 100vw"
+                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+                <div className="p-6">
+                  <h3 className="font-display text-lg font-semibold text-(--color-ink)">{loc(post.title, locale)}</h3>
+                  <p className="mt-2 line-clamp-3 text-sm text-(--color-ink-soft)">{loc(post.excerpt, locale)}</p>
+                </div>
               </Link>
             ))}
           </div>

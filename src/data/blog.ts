@@ -58,6 +58,18 @@ export const blogPosts: BlogPost[] = [
           ar: "عرض السعر دون أوراق بيانات فنية داعمة يُعد ناقصاً. قبل إنهاء المجموعة، اطلبوا التركيبة والمنشأ وأي وثائق شهادات متاحة لكل منتج، حتى تبقى ادعاءاتكم الخاصة لعملائكم دقيقة.",
         },
       },
+      {
+        heading: {
+          en: "Starting from 50 pieces with Marrakech-direct logistics",
+          fr: "Démarrer à partir de 50 pièces avec une logistique directe depuis Marrakech",
+          ar: "البدء من 50 قطعة مع شحن مباشر من مراكش",
+        },
+        body: {
+          en: "From our facility in Marrakech's industrial zone, we support both emerging skincare brands and established spa distributors with MOQs starting at 50 pieces per product, ECOCERT and 100% Organic alignment, and in-house EU/US-compliant label design.",
+          fr: "Depuis notre site dans la zone industrielle de Marrakech, nous accompagnons les marques émergentes comme les distributeurs spa avec des MOQ dès 50 pièces par produit, la conformité ECOCERT et 100% Biologique, ainsi qu'un design d'étiquettes aux normes UE/US.",
+          ar: "من مقرنا في المنطقة الصناعية بمراكش، ندعم العلامات التجارية الناشئة وموزعي السبا بحد أدنى للطلب يبدأ من 50 قطعة لكل منتج، مع مطابقة ECOCERT والمنتجات العضوية 100% وتصميم ملصقات وفق المعايير الأوروبية والأمريكية.",
+        },
+      },
     ],
   },
   {
@@ -101,6 +113,18 @@ export const blogPosts: BlogPost[] = [
           ar: "لا نفترض أن صيغتي المسحوق والحجر تتشاركان تركيبة متطابقة، ولا ننشر أي ادعاءات بتبييض البشرة لأي منهما. يُوثّق كل صيغة بشكل فردي عند الطلب.",
         },
       },
+      {
+        heading: {
+          en: "Packaging and private-label options for Nila",
+          fr: "Options de conditionnement et marque privée pour le Nila",
+          ar: "خيارات التعبئة والعلامة الخاصة للنيلة",
+        },
+        body: {
+          en: "We supply authentic Moroccan Blue Nila in bulk 1kg–25kg formats for spas and formulators, as well as retail jars and pouches starting from 50 pieces with custom EU/US-compliant labeling, batch dates, and expiration dates.",
+          fr: "Nous fournissons du Nila bleu marocain authentique en vrac (1 kg à 25 kg) pour les spas et formulateurs, ainsi qu'en pots et sachets dès 50 pièces avec étiquetage conforme UE/US, numéro de lot et date d'expiration.",
+          ar: "نوفر النيلة الزرقاء المغربية الأصلية بالجملة (1 كغ إلى 25 كغ) للمنتجعات والمصنعين، وكذلك في عبوات وأكياس للبيع بالتجزئة ابتداءً من 50 قطعة مع ملصقات مطابقة للمعايير الأوروبية والأمريكية.",
+        },
+      },
     ],
   },
   {
@@ -134,6 +158,18 @@ export const blogPosts: BlogPost[] = [
           en: "Mixing bulk-format soap with a retail-ready glove and a private-label jar of clay rarely looks intentional on a shelf. Where possible, keep the packaging format consistent across a collection, or clearly separate professional bulk ranges from consumer retail ranges.",
           fr: "Mélanger un savon en format vrac avec un gant prêt-à-vendre et un pot d'argile en marque privée paraît rarement intentionnel en rayon. Dans la mesure du possible, conservez un format de conditionnement cohérent au sein d'une collection, ou séparez clairement les gammes professionnelles en vrac des gammes grand public prêtes-à-vendre.",
           ar: "نادراً ما يبدو مزج صابون بصيغة الجملة مع قفاز جاهز للبيع وعبوة طين بعلامة خاصة مقصوداً على الرف. قدر الإمكان، حافظوا على اتساق صيغة التعبئة ضمن المجموعة، أو افصلوا بوضوح بين التشكيلات المهنية بالجملة وتشكيلات البيع بالتجزئة للمستهلك.",
+        },
+      },
+      {
+        heading: {
+          en: "Why spas and retailers source hammam lines from Marrakech",
+          fr: "Pourquoi les spas et détaillants sourcent leurs gammes hammam à Marrakech",
+          ar: "لماذا يختار أصحاب السبا والمتاجر التوريد من مراكش",
+        },
+        body: {
+          en: "Sourcing directly from Marrakech ensures authentic olive-macerated Moroccan black soap, genuine Atlas Ghassoul clay, and properly woven Kessa gloves in one consolidated shipment—with private-label options starting from 50 pieces.",
+          fr: "S'approvisionner directement à Marrakech garantit un véritable savon noir aux olives, du Ghassoul authentique de l'Atlas et des gants Kessa tissés avec soin dans une seule expédition consolidée, dès 50 pièces en marque privée.",
+          ar: "التوريد المباشر من مراكش يضمن لكم الصابون البلدي الأصيل بالزيتون وطين غاسول الأطلس الحقيقي وليفة الكيس عالية الجودة في شحنة واحدة، مع خيارات العلامة الخاصة ابتداءً من 50 قطعة.",
         },
       },
     ],
@@ -171,11 +207,23 @@ export const blogPosts: BlogPost[] = [
           ar: "تستخدم بعض الروتينات السدر كعلاج لفروة الرأس قبل الغسيل والغاسول كخطوة تنظيف ألطف وخالية من الصابون. يمكن للمشترين الذين يُجمّعون مجموعة للعناية بالشعر تقديم الاثنين كخطوتين مكمّلتين بدلاً من منتجين متنافسين.",
         },
       },
+      {
+        heading: {
+          en: "100% Natural botanical sourcing and private label readiness",
+          fr: "Approvisionnement botanique 100% naturel et prêt pour la marque privée",
+          ar: "توريد نباتي طبيعي 100% وجاهز للعلامات الخاصة",
+        },
+        body: {
+          en: "Both Sidr and Ghassoul powders are finely milled and sieved in Morocco without synthetic additives, making them ideal for clean-beauty hair brands. Available in bulk sacks or retail pouches starting from 50 pieces with full INCI and SDS documentation.",
+          fr: "Les poudres de Sidr et de Ghassoul sont finement moulues et tamisées au Maroc sans additifs synthétiques, idéales pour les marques de beauté naturelle. Disponibles en vrac ou en sachets dès 50 pièces avec documentation INCI et FDS.",
+          ar: "يُطحن مسحوق السدر والغاسول ويُنخل بعناية في المغرب دون إضافات صناعية، مما يجعلهما مثاليين لعلامات العناية الطبيعية بالشعر، ومتوفرين بالجملة أو في عبوات ابتداءً من 50 قطعة مع وثائق INCI وSDS.",
+        },
+      },
     ],
   },
   {
     slug: "rose-water-hydrosol-or-formulated",
-    image: "/images/blog/rose-water-hydrosol-or-formulated.webp",
+    image: "/images/products/rose-water.jpg",
     imageAlt: { en: "Bottle of rose water surrounded by dried rose buds", fr: "Flacon d'eau de rose entouré de boutons de rose séchés", ar: "زجاجة ماء الورد محاطة ببراعم الورد المجففة" },
     date: "2026-12-08",
     title: {
@@ -204,6 +252,18 @@ export const blogPosts: BlogPost[] = [
           en: "Because the production method affects composition, shelf life and suitability for certain formulations, we state the actual method — hydrosol or formulated — on the technical data sheet for each batch rather than assuming one by default.",
           fr: "La méthode de production influant sur la composition, la durée de conservation et l'adéquation à certaines formulations, nous indiquons la méthode réelle — hydrolat ou formulation — sur la fiche technique de chaque lot plutôt que de présumer l'une d'elles par défaut.",
           ar: "نظراً لأن طريقة الإنتاج تؤثر على التركيبة ومدة الصلاحية وملاءمة بعض التركيبات، فإننا نذكر الطريقة الفعلية — هيدروسول أو مركّب — في ورقة البيانات الفنية لكل دفعة بدلاً من افتراض إحداهما كإعداد افتراضي.",
+        },
+      },
+      {
+        heading: {
+          en: "From Kelâat M'Gouna rose valleys to export-ready bottles",
+          fr: "Des vallées des roses de Kelâat M'Gouna aux flacons prêts à l'export",
+          ar: "من وادي الورود بقلعة مكونة إلى عبوات جاهزة للتصدير",
+        },
+        body: {
+          en: "We bottle Moroccan Rosa Damascena hydrosol in UV-protected glass and spray formats starting from 50 pieces for private label, complete with custom EU/US-compliant labels, batch numbers, and expiration dates.",
+          fr: "Nous conditionnons l'hydrolat de Rosa Damascena du Maroc en flacons en verre anti-UV et sprays dès 50 pièces en marque privée, avec étiquettes conformes UE/US, numéros de lot et dates d'expiration.",
+          ar: "نقوم بتعبئة ماء الورد المغربي (Rosa Damascena) في قنينات زجاجية وبخاخات محمية من الأشعة ابتداءً من 50 قطعة للعلامات الخاصة، مع ملصقات مطابقة للمعايير الأوروبية والأمريكية.",
         },
       },
     ],
@@ -239,6 +299,195 @@ export const blogPosts: BlogPost[] = [
           en: "Heritage positioning should rest on genuine product context rather than invented history. We can supply verified cultural background for each product so your packaging copy stays accurate rather than embellished.",
           fr: "Le positionnement patrimonial doit reposer sur un contexte produit authentique plutôt que sur une histoire inventée. Nous pouvons fournir un contexte culturel vérifié pour chaque produit afin que vos textes d'emballage restent exacts et non enjolivés.",
           ar: "يجب أن يستند التموضع التراثي إلى سياق حقيقي للمنتج وليس إلى تاريخ مُختلق. يمكننا تقديم خلفية ثقافية موثقة لكل منتج حتى يبقى نص تغليفكم دقيقاً وليس مُجمّلاً.",
+        },
+      },
+      {
+        heading: {
+          en: "Turnkey gift-set design and low 50-piece MOQs",
+          fr: "Conception clé en main de coffrets cadeaux et faibles MOQ dès 50 pièces",
+          ar: "تصميم متكامل لمجموعات الهدايا وحد أدنى يبدأ من 50 قطعة",
+        },
+        body: {
+          en: "Our Marrakech team helps retailers, hotels, and e-commerce brands assemble custom Moroccan beauty gift boxes starting from 50 sets—including dedicated label design compliant with European and US regulations, batch tracking, and worldwide shipping.",
+          fr: "Notre équipe à Marrakech accompagne les détaillants, hôtels et marques e-commerce pour assembler des coffrets beauté marocains dès 50 unités, incluant le design d'étiquettes conformes UE/US, la traçabilité des lots et l'expédition internationale.",
+          ar: "يساعدكم فريقنا في مراكش على تجهيز علب هدايا الجمال المغربي ابتداءً من 50 مجموعة، مع تصميم ملصقات مطابق للمعايير الأوروبية والأمريكية وتتبع الدفعات والشحن الدولي.",
+        },
+      },
+    ],
+  },
+  {
+    slug: "wholesale-private-label-moroccan-cosmetics-marrakech",
+    image: "/images/site/private-label.webp",
+    imageAlt: {
+      en: "Private label Moroccan cosmetics bottles and natural ingredients in Marrakech",
+      fr: "Flacons de cosmétiques marocains en marque privée et ingrédients naturels à Marrakech",
+      ar: "عبوات مستحضرات التجميل المغربية للعلامات الخاصة ومكونات طبيعية في مراكش",
+    },
+    date: "2026-12-10",
+    title: {
+      en: "Wholesale & Private Label Moroccan Cosmetics from Marrakech: A Complete Buyer's Guide",
+      fr: "Cosmétiques Marocains en Gros et Marque Privée depuis Marrakech : Guide Complet de l'Acheteur",
+      ar: "مستحضرات التجميل المغربية بالجملة والعلامات الخاصة من مراكش: دليل المشتري الشامل",
+    },
+    excerpt: {
+      en: "Everything B2B buyers, spas, and beauty brands need to know about sourcing ECOCERT-aligned Moroccan argan oil, black soap, and rose water from Marrakech with MOQs starting at 50 pieces and EU/US-compliant label design.",
+      fr: "Tout ce que les acheteurs B2B, spas et marques de beauté doivent savoir pour sourcer de l'huile d'argan, du savon noir et de l'eau de rose du Maroc depuis Marrakech, avec un MOQ dès 50 pièces et des étiquettes conformes UE/US.",
+      ar: "كل ما يحتاج المشترون المحترفون والمنتجعات الصحية والعلامات التجارية معرفته حول استيراد زيت الأركان والصابون البلدي وماء الورد من مراكش بحد أدنى للطلب يبدأ من 50 قطعة وتصميم ملصقات مطابق للمعايير الأوروبية والأمريكية.",
+    },
+    relatedProducts: ["argan-oil", "prickly-pear-seed-oil", "moroccan-black-soap", "rose-water"],
+    sections: [
+      {
+        heading: {
+          en: "Direct sourcing from Marrakech's industrial zone",
+          fr: "Approvisionnement direct depuis la zone industrielle de Marrakech",
+          ar: "توريد مباشر من المنطقة الصناعية بمراكش",
+        },
+        body: {
+          en: "Working directly with a Marrakech-based producer eliminates middlemen and gives brands full visibility into batch freshness, cold-pressed extraction, and raw material origin across Morocco—from Souss-Massa argan cooperatives to Kelâat M'Gouna rose valleys.",
+          fr: "Travailler directement avec un producteur basé à Marrakech supprime les intermédiaires et offre aux marques une visibilité complète sur la fraîcheur des lots, l'extraction à froid et l'origine des matières premières à travers le Maroc.",
+          ar: "العمل مباشرة مع منتج مقره مراكش يلغي الوسطاء ويمنح العلامات التجارية رؤية كاملة لجودة الدفعات والعصر على البارد ومصدر المواد الخام في مختلف مناطق المغرب.",
+        },
+      },
+      {
+        heading: {
+          en: "Low MOQs from 50 pieces and EU/US label design",
+          fr: "Faibles MOQ dès 50 pièces et design d'étiquettes UE/US",
+          ar: "حد أدنى مرن للطلب يبدأ من 50 قطعة وتصميم ملصقات UE/US",
+        },
+        body: {
+          en: "Whether you are launching a boutique skincare line or expanding a spa retail shelf, private label runs start from 50 pieces per product. Our dedicated in-house designer prepares commercial labels compliant with European and US standards, including batch numbers and expiration dates.",
+          fr: "Que vous lanciez une gamme de soins ou équipiez un spa, nos séries en marque privée démarrent à partir de 50 pièces par produit. Notre designer dédié prépare des étiquettes commerciales conformes aux normes européennes et américaines, avec numéro de lot et date d'expiration.",
+          ar: "سواء كنتم تطلقون علامة عناية بالبشرة أو تجهزون منتجعاً صحياً، تبدأ طلبات العلامة الخاصة من 50 قطعة لكل منتج، مع مصمم مختص لإعداد ملصقات تجارية مطابقة للمعايير الأوروبية والأمريكية تتضمن تاريخ الدفعة وتاريخ الانتهاء.",
+        },
+      },
+      {
+        heading: {
+          en: "Documentation, ECOCERT & 100% Organic compliance",
+          fr: "Documentation, conformité ECOCERT et 100% Biologique",
+          ar: "الوثائق الفنية ومطابقة ECOCERT والمنتجات العضوية 100%",
+        },
+        body: {
+          en: "Exporting cosmetic products to Europe, the UK, North America, or the Gulf requires clear technical paperwork. For every wholesale and private label order, we provide INCI ingredient lists, Safety Data Sheets (SDS/MSDS), Certificates of Analysis (COA), and ECOCERT / 100% Organic supporting documentation so your customs clearance and retail onboarding run smoothly.",
+          fr: "L'exportation de produits cosmétiques vers l'Europe, le Royaume-Uni, l'Amérique du Nord ou le Golfe exige une documentation technique complète. Pour chaque commande en gros ou marque privée, nous fournissons les listes INCI, fiches de données de sécurité (FDS/MSDS), certificats d'analyse (COA) et documents ECOCERT / 100% Biologique.",
+          ar: "يتطلب تصدير مستحضرات التجميل إلى أوروبا والمملكة المتحدة وأمريكا الشمالية والخليج وثائق فنية دقيقة. لكل طلبية جملة أو علامة خاصة، نوفر قوائم المكونات INCI وبيانات السلامة SDS/MSDS وشهادات التحليل COA ووثائق ECOCERT والمنتجات العضوية 100% لتسهيل التخليص الجمركي.",
+        },
+      },
+    ],
+  },
+  {
+    slug: "prickly-pear-seed-oil-morocco-cold-pressed-guide",
+    image: "/images/products/prickly-pear-seed-oil.webp",
+    imageAlt: {
+      en: "Cold-pressed Moroccan prickly pear seed oil in amber dropper bottles",
+      fr: "Huile de pépins de figue de barbarie marocaine pressée à froid",
+      ar: "زيت بذور التين الشوكي المغربي المعصور على البارد",
+    },
+    date: "2026-12-12",
+    title: {
+      en: "Moroccan Prickly Pear Seed Oil: Why Cold-Pressed Extraction Matters for Skincare Brands",
+      fr: "Huile de Pépins de Figue de Barbarie du Maroc : Pourquoi l'Extraction à Froid Compte",
+      ar: "زيت بذور التين الشوكي المغربي: لماذا يهم العصر على البارد لعلامات التجميل",
+    },
+    excerpt: {
+      en: "Discover why authentic cold-pressed prickly pear seed oil from Morocco commands a premium in anti-aging skincare, how to verify purity, and how brands package it for retail and bulk distribution.",
+      fr: "Découvrez pourquoi l'huile de pépins de figue de barbarie marocaine pressée à froid est prisée en soin anti-âge, comment vérifier sa pureté et comment la conditionner.",
+      ar: "اكتشفوا لماذا يُعد زيت بذور التين الشوكي المغربي المعصور على البارد من أثمن الزيوت في مستحضرات مكافحة الشيخوخة، وكيفية التحقق من نقاوته وتعبئته.",
+    },
+    relatedProducts: ["prickly-pear-seed-oil", "argan-oil"],
+    sections: [
+      {
+        heading: {
+          en: "High vitamin E and linoleic acid concentration",
+          fr: "Forte concentration en vitamine E et acide linoléique",
+          ar: "تركيز عالٍ من فيتامين E وحمض اللينوليك",
+        },
+        body: {
+          en: "It takes roughly one ton of prickly pear fruit to yield a single liter of pure seed oil. Cold-pressing preserves delicate tocopherols (vitamin E) and essential fatty acids that heat-refined or diluted oils lose during processing.",
+          fr: "Il faut environ une tonne de figues de barbarie pour obtenir un seul litre d'huile de pépins pure. La pression à froid préserve les tocophérols (vitamine E) et les acides gras essentiels.",
+          ar: "يتطلب استخراج لتر واحد من زيت بذور التين الشوكي النقي حوالي طن واحد من الثمار، ويحافظ العصر على البارد على فيتامين E والأحماض الدهنية الأساسية.",
+        },
+      },
+      {
+        heading: {
+          en: "Bulk jerrycans and UV-protected retail droppers",
+          fr: "Bidons en vrac et flacons compte-gouttes anti-UV",
+          ar: "عبوات بالجملة وقطارات زجاجية محمية من الأشعة",
+        },
+        body: {
+          en: "To protect the oil from oxidation, we supply both 5L bulk containers for formulators and amber glass dropper bottles (30ml, 50ml, 100ml) ready for private label branding.",
+          fr: "Pour protéger l'huile de l'oxydation, nous fournissons des bidons de 5L pour les formulateurs ainsi que des flacons compte-gouttes en verre ambré (30 ml, 50 ml, 100 ml) prêts pour la marque privée.",
+          ar: "لحماية الزيت من الأكسدة، نوفر عبوات 5 لتر للمصنعين وقطارات زجاجية عنبرية (30 مل، 50 مل، 100 مل) جاهزة للعلامات الخاصة.",
+        },
+      },
+      {
+        heading: {
+          en: "How to verify pure Moroccan prickly pear seed oil",
+          fr: "Comment vérifier la pureté de l'huile de pépins de figue de barbarie",
+          ar: "كيف تتحقق من نقاوة زيت بذور التين الشوكي المغربي",
+        },
+        body: {
+          en: "Authentic cold-pressed prickly pear seed oil has a subtle, nutty-green aroma, a golden-green hue, and absorbs rapidly without leaving a greasy film. Always request a batch-specific Certificate of Analysis (COA) showing fatty acid profile (linoleic acid typically 58–65%) and peroxide value.",
+          fr: "Une véritable huile de pépins de figue de barbarie pressée à froid possède une odeur végétale discrète, une teinte dorée-verte et pénètre rapidement sans film gras. Demandez toujours un certificat d'analyse (COA) spécifique au lot.",
+          ar: "يتميز زيت بذور التين الشوكي النقي المعصور على البارد برائحة نباتية خفيفة ولون ذهبي مخضر وسرعة امتصاص دون ترك أثر دهني. احرص دائماً على طلب شهادة التحليل COA الخاصة بالدفعة.",
+        },
+      },
+    ],
+  },
+  {
+    slug: "ghassoul-clay-atlas-mountains-spa-formulation",
+    image: "/images/products/ghassoul-clay.webp",
+    imageAlt: {
+      en: "Natural Moroccan Ghassoul clay from the Atlas Mountains",
+      fr: "Argile Ghassoul naturelle des montagnes de l'Atlas au Maroc",
+      ar: "طين الغاسول المغربي الطبيعي من جبال الأطلس",
+    },
+    date: "2026-12-14",
+    title: {
+      en: "Atlas Mountains Ghassoul Clay: Mineral Profile & Spa Formulation Guide",
+      fr: "Argile Ghassoul de l'Atlas : Profil Minéral et Guide de Formulation Spa",
+      ar: "طين الغاسول من جبال الأطلس: التركيبة المعدنية ودليل تحضير مستحضرات السبا",
+    },
+    excerpt: {
+      en: "A practical guide for spas, formulators, and natural hair-care brands on using Moroccan Ghassoul (Rhassoul) clay in detoxifying masks, scalp cleansers, and traditional hammam menus.",
+      fr: "Guide pratique pour les spas et marques capillaires sur l'utilisation du Ghassoul marocain dans les masques détox, soins du cuir chevelu et rituels hammam.",
+      ar: "دليل عملي للمنتجعات الصحية وعلامات العناية بالشعر حول استخدام الغاسول المغربي في أقنعة التنقية وتنظيف فروة الرأس وبرامج الحمام المغربي.",
+    },
+    relatedProducts: ["ghassoul-clay", "moroccan-black-soap", "rose-water"],
+    sections: [
+      {
+        heading: {
+          en: "Why Atlas Ghassoul stands apart from ordinary clays",
+          fr: "Pourquoi le Ghassoul de l'Atlas se distingue des argiles classiques",
+          ar: "لماذا يتميز غاسول الأطلس عن باقي أنواع الطين",
+        },
+        body: {
+          en: "Mined in Morocco's Middle Atlas region, Ghassoul is naturally rich in magnesium and silica. Unlike harsh synthetic surfactants, it cleanses hair and skin through gentle ion exchange without stripping natural lipids.",
+          fr: "Extrait dans le Moyen Atlas marocain, le Ghassoul est naturellement riche en magnésium et silice. Contrairement aux tensioactifs agressifs, il nettoie par échange ionique doux.",
+          ar: "يُستخرج الغاسول من منطقة الأطلس المتوسط بالمغرب، وهو غني طبيعياً بالمغنيسيوم والسيليكا، وينظف الشعر والبشرة بلطف دون تجريدهما من الزيوت الطبيعية.",
+        },
+      },
+      {
+        heading: {
+          en: "Pairing Ghassoul with Rose Water and Argan Oil",
+          fr: "Associer le Ghassoul à l'Eau de Rose et à l'Huile d'Argan",
+          ar: "مزج الغاسول مع ماء الورد وزيت الأركان",
+        },
+        body: {
+          en: "In professional spa protocols, Ghassoul powder is hydrated with steam-distilled Moroccan rose water and finished with a few drops of cold-pressed argan oil—creating a high-margin, 100% natural treatment.",
+          fr: "Dans les protocoles spa professionnels, la poudre de Ghassoul est hydratée avec de l'eau de rose distillée à la vapeur et enrichie de quelques gouttes d'huile d'argan.",
+          ar: "في بروتوكولات السبا الاحترافية، يُمزج مسحوق الغاسول بماء الورد المغربي المقطر بالبخار مع قطرات من زيت الأركان المعصور على البارد لعلاج طبيعي 100%.",
+        },
+      },
+      {
+        heading: {
+          en: "Packaging formats for spas and retail brands",
+          fr: "Formats de conditionnement pour spas et marques de détail",
+          ar: "أحجام التعبئة للمنتجعات الصحية والعلامات التجارية",
+        },
+        body: {
+          en: "Available in bulk 1kg, 5kg, and 25kg bags for hammam spas and formulators, as well as retail-ready kraft pouches and jars starting from 50 pieces with custom private-label artwork.",
+          fr: "Disponible en sacs vrac de 1 kg, 5 kg et 25 kg pour les spas et formulateurs, ainsi qu'en sachets kraft et pots prêts à la vente dès 50 pièces avec étiquetage personnalisé.",
+          ar: "متوفر في أكياس جملة 1 كغ و5 كغ و25 كغ للمنتجعات الصحية والمصنعين، وكذلك في عبوات وأكياس كرافت جاهزة للبيع بالتجزئة ابتداءً من 50 قطعة بتصميم خاص.",
         },
       },
     ],

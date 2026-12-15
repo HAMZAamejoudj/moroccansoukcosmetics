@@ -43,7 +43,7 @@
     "exploreProducts": "Découvrir Nos Produits",
     "discoverRituals": "Découvrir les Rituels Beauté Marocains",
     "moq": "Quantité Minimale",
-    "onRequest": "Sur demande",
+    "onRequest": "À partir de 50 pièces",
     "confirmedInQuotation": "Confirmé avec votre devis",
     "relatedProducts": "Produits Complémentaires",
     "relatedRituals": "Rituels Beauté Associés",
@@ -61,16 +61,16 @@
         {
           "eyebrow": "Pressée à Marrakech",
           "title": "L'Or Liquide du Maroc",
-          "subtitle": "Huile d'argan pressée à froid, sourcée et conditionnée avec soin — pour cheveux, peau et ongles.",
+          "subtitle": "Huile d'argan pressée à froid, sourcée et conditionnée avec soin à Marrakech — riche en vitamine E et acides gras essentiels pour cheveux, peau et ongles. Disponible en vrac et marque privée dès 50 pièces, qualité ECOCERT & 100% Biologique.",
           "cta": "Découvrir l'huile d'argan",
           "href": "/products/argan-oil",
-          "image": "/images/products/argan-oil.webp",
+          "image": "/images/rituals/hammam-ritual.webp",
           "imageAlt": "Flacon d'huile d'argan biologique Moroccan Souk Cosmetics"
         },
         {
           "eyebrow": "Une couleur introuvable ailleurs",
           "title": "Le Nila, le bleu traditionnel marocain",
-          "subtitle": "Poudre et pierre de nila pures, utilisées depuis des générations dans les rituels de beauté marocains.",
+          "subtitle": "Poudre et pierre de nila pure du Maroc, utilisées depuis des générations dans les rituels de beauté sahariens et de l'Atlas pour illuminer le teint et formuler des masques spa authentiques.",
           "cta": "Découvrir le Nila",
           "href": "/products/blue-nila",
           "image": "/images/products/blue-nila.webp",
@@ -79,7 +79,7 @@
         {
           "eyebrow": "Le rituel du hammam",
           "title": "Vapeur, purification, renouveau",
-          "subtitle": "Savon noir, gant kessa et eau de rose — les essentiels d'un hammam marocain authentique.",
+          "subtitle": "Savon noir aux olives, gant kessa tissé et eau de rose de Kelâat M'Gouna — les essentiels complets d'un hammam marocain authentique, élaborés à Marrakech pour spas, boutiques et marques de beauté.",
           "cta": "Découvrir le rituel",
           "href": "/rituals/hammam-ritual",
           "image": "/images/products/moroccan-black-soap.webp",
@@ -221,7 +221,9 @@
     "samplesBody": "Échantillons de pré-production disponibles pour la plupart des projets de marque privée ; coût et délai confirmés sur demande.",
     "documentationBody": "Déclarations INCI, fiches techniques et documents de certification applicables fournis avec votre projet, lorsque disponibles.",
     "planningBody": "Nous recommandons de commencer par un bref appel de découverte ou un cahier des charges écrit couvrant votre marché cible, positionnement souhaité et calendrier.",
-    "processBody": "Sélection, échantillonnage, validation des étiquettes, production et expédition — chaque étape confirmée par écrit avant de passer à la suivante."
+    "processBody": "Sélection, échantillonnage, validation des étiquettes, production et expédition — chaque étape confirmée par écrit avant de passer à la suivante.",
+    "designerTitle": "Designer d'Étiquettes Dédié (Normes UE & US)",
+    "designerBody": "Nous mettons à la disposition de nos clients un designer dédié pour concevoir des étiquettes commerciales conformes aux normes européennes et américaines, incluant la date de lot et la date d'expiration."
   },
   "about": {
     "title": "À Propos de Moroccan Souk Cosmetics",

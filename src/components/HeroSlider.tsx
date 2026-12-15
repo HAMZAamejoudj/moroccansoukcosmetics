@@ -165,7 +165,7 @@ export function HeroSlider({ slides, locale }: { slides: HeroSlideContent[]; loc
         </div>
 
         {/* Controls */}
-        <div className="mt-10 flex items-center gap-6 md:mt-14">
+        <div className="mt-10 flex items-center justify-center gap-6 md:mt-14">
           <button
             type="button"
             onClick={() => goTo(active - 1)}

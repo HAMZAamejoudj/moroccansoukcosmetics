@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { routing, localeDirections, type Locale } from "@/i18n/routing";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import "../globals.css";
 
 export function generateStaticParams() {
@@ -79,6 +80,7 @@ export default async function LocaleLayout({
           <Header locale={locale as Locale} />
           <main>{children}</main>
           <Footer locale={locale as Locale} />
+        <WhatsAppFloat />
         </NextIntlClientProvider>
       </body>
     </html>
