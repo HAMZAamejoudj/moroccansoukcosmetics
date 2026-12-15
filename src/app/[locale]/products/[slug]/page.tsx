@@ -9,7 +9,7 @@ import {
   t as loc,
 } from "@/lib/data";
 import { rituals } from "@/data/rituals";
-import { ImagePlaceholder } from "@/components/ImagePlaceholder";
+import Image from "next/image";
 import { ProductCardClient } from "@/components/ProductCardClient";
 import type { Locale } from "@/i18n/routing";
 
@@ -69,8 +69,15 @@ export default async function ProductDetailPage({
 
       {/* Hero */}
       <div className="mt-6 grid gap-10 lg:grid-cols-2">
-        <div className="aspect-square overflow-hidden rounded-2xl bg-(--color-sand)">
-          <ImagePlaceholder label={loc(product.name, locale)} />
+        <div className="relative aspect-square overflow-hidden rounded-2xl bg-(--color-sand)">
+          <Image
+            src={product.image}
+            alt={loc(product.imageAlt, locale)}
+            fill
+            priority
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="object-cover"
+          />
         </div>
         <div>
           {category && (

@@ -85,7 +85,7 @@ export const products: Product[] = [
     ],
     relatedProducts: ["prickly-pear-seed-oil", "rose-water"],
     relatedRituals: ["hair-care-ritual", "facial-care-ritual"],
-    image: "/images/products/argan-oil.jpg",
+    image: "/images/products/argan-oil.webp",
     imageAlt: {
       en: "Bottle of cosmetic Moroccan argan oil beside argan kernels",
       fr: "Flacon d'huile d'argan marocaine cosmétique à côté d'amandons d'argan",
@@ -168,7 +168,7 @@ export const products: Product[] = [
     ],
     relatedProducts: ["argan-oil", "ghassoul-clay"],
     relatedRituals: ["facial-care-ritual"],
-    image: "/images/products/prickly-pear-seed-oil.jpg",
+    image: "/images/products/prickly-pear-seed-oil.webp",
     imageAlt: {
       en: "Small amber bottle of prickly pear seed oil",
       fr: "Petit flacon ambré d'huile de pépins de figue de Barbarie",
@@ -250,7 +250,7 @@ export const products: Product[] = [
     ],
     relatedProducts: ["moroccan-kessa-glove", "ghassoul-clay"],
     relatedRituals: ["hammam-ritual"],
-    image: "/images/products/moroccan-black-soap.jpg",
+    image: "/images/products/moroccan-black-soap.webp",
     imageAlt: {
       en: "Tub of traditional Moroccan black soap paste",
       fr: "Pot de pâte de savon noir marocain traditionnel",
@@ -332,7 +332,7 @@ export const products: Product[] = [
     ],
     relatedProducts: ["moroccan-black-soap", "moroccan-kessa-glove"],
     relatedRituals: ["hammam-ritual", "hair-care-ritual"],
-    image: "/images/products/ghassoul-clay.jpg",
+    image: "/images/products/ghassoul-clay.webp",
     imageAlt: {
       en: "Reddish-brown Ghassoul clay powder in a bowl",
       fr: "Poudre d'argile Ghassoul brun-rougeâtre dans un bol",
@@ -414,7 +414,7 @@ export const products: Product[] = [
     ],
     relatedProducts: ["ghassoul-clay", "argan-oil"],
     relatedRituals: ["facial-care-ritual"],
-    image: "/images/products/rose-water.jpg",
+    image: "/images/products/rose-water.webp",
     imageAlt: {
       en: "Bottle of Moroccan rose water with fresh rose petals",
       fr: "Flacon d'eau de rose marocaine avec des pétales de rose fraîches",
@@ -496,7 +496,7 @@ export const products: Product[] = [
     ],
     relatedProducts: ["aker-fassi-powder"],
     relatedRituals: ["colour-cosmetics-ritual"],
-    image: "/images/products/blue-nila.jpg",
+    image: "/images/products/blue-nila.webp",
     imageAlt: {
       en: "Blue Nila powder next to a compressed Nila stone",
       fr: "Poudre de Nila bleu à côté d'une pierre de Nila compressée",
@@ -568,7 +568,7 @@ export const products: Product[] = [
     ],
     relatedProducts: ["blue-nila"],
     relatedRituals: ["colour-cosmetics-ritual"],
-    image: "/images/products/aker-fassi-powder.jpg",
+    image: "/images/products/aker-fassi-powder.webp",
     imageAlt: {
       en: "Reddish Aker Fassi powder in a small dish",
       fr: "Poudre rougeâtre d'Aker Fassi dans un petit plat",
@@ -650,7 +650,7 @@ export const products: Product[] = [
     ],
     relatedProducts: ["ghassoul-clay"],
     relatedRituals: ["hair-care-ritual"],
-    image: "/images/products/sidr-powder.jpg",
+    image: "/images/products/sidr-powder.webp",
     imageAlt: {
       en: "Light green Sidr leaf powder in a bowl",
       fr: "Poudre de feuilles de Sidr vert clair dans un bol",
@@ -731,7 +731,7 @@ export const products: Product[] = [
     ],
     relatedProducts: ["moroccan-black-soap", "ghassoul-clay"],
     relatedRituals: ["hammam-ritual"],
-    image: "/images/products/moroccan-kessa-glove.jpg",
+    image: "/images/products/moroccan-kessa-glove.webp",
     imageAlt: {
       en: "Woven Moroccan Kessa exfoliating glove",
       fr: "Gant exfoliant marocain Kessa tissé",
@@ -803,7 +803,7 @@ export const products: Product[] = [
     ],
     relatedProducts: ["moroccan-black-soap", "ghassoul-clay"],
     relatedRituals: ["hammam-ritual"],
-    image: "/images/products/tabrima-powder.jpg",
+    image: "/images/products/tabrima-powder.webp",
     imageAlt: {
       en: "Earth-toned Tabrima hammam powder in a bowl",
       fr: "Poudre de hammam Tabrima aux tons terreux dans un bol",

@@ -4,7 +4,7 @@ import { t as loc } from "@/lib/data";
 import { getCategory } from "@/lib/data";
 import type { Product } from "@/data/types";
 import type { Locale } from "@/i18n/routing";
-import { ImagePlaceholder } from "./ImagePlaceholder";
+import Image from "next/image";
 
 export async function ProductCard({ product, locale }: { product: Product; locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "common" });
@@ -15,8 +15,14 @@ export async function ProductCard({ product, locale }: { product: Product; local
       href={`/products/${product.slug}`}
       className="group flex h-full flex-col overflow-hidden rounded-2xl border border-(--color-line) bg-(--color-white) transition-shadow hover:shadow-lg"
     >
-      <div className="aspect-[4/3] w-full overflow-hidden bg-(--color-sand)">
-        <ImagePlaceholder label={loc(product.name, locale)} />
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-(--color-sand)">
+        <Image
+          src={product.image}
+          alt={loc(product.imageAlt, locale)}
+          fill
+          sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+          className="object-cover transition-transform duration-300 group-hover:scale-105"
+        />
       </div>
       <div className="flex flex-1 flex-col gap-2 p-5">
         {category && (
