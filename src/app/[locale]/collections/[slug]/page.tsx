@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import Image from "next/image";
 import { collections, getCollection, getCollectionProducts, t as loc } from "@/lib/data";
 import { Link } from "@/i18n/navigation";
 import { ProductCardClient } from "@/components/ProductCardClient";
@@ -34,6 +35,16 @@ export default async function CollectionDetailPage({
 
   return (
     <div className="container-site py-16">
+      <div className="relative mb-10 aspect-[21/9] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
+        <Image
+          src={collection.image}
+          alt={loc(collection.imageAlt, locale)}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
+      </div>
       <h1 className="text-4xl font-semibold">{loc(collection.name, locale)}</h1>
       <p className="mt-3 max-w-2xl text-(--color-ink-soft)">{loc(collection.description, locale)}</p>
       <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

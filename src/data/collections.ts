@@ -5,11 +5,15 @@ export interface Collection {
   name: LocalizedText;
   description: LocalizedText;
   products: string[];
+  image: string;
+  imageAlt: LocalizedText;
 }
 
 export const collections: Collection[] = [
   {
     slug: "hammam-essentials",
+    image: "/images/collections/hammam-essentials.webp",
+    imageAlt: { en: "Kessa glove, black soap and hair serum used in a hammam ritual", fr: "Gant de Kessa, savon noir et sérum capillaire utilisés dans un rituel de hammam", ar: "قفاز الكيس والصابون الأسود وسيروم الشعر المستخدمة في طقوس الحمام" },
     name: { en: "Hammam Essentials", fr: "Hammam Essentiel", ar: "أساسيات الحمام" },
     description: {
       en: "The core sequence used in a traditional Moroccan hammam session: black soap, exfoliation and clay cleansing.",
@@ -20,6 +24,8 @@ export const collections: Collection[] = [
   },
   {
     slug: "natural-beauty-oils",
+    image: "/images/collections/natural-beauty-oils.webp",
+    imageAlt: { en: "Rose water, argan oil, hair oil, lotion and clay jars arranged together", fr: "Eau de rose, huile d'argan, huile capillaire, lotion et pots d'argile réunis", ar: "ماء الورد وزيت الأركان وزيت الشعر واللوسيون وأواني الطين مجتمعة" },
     name: { en: "Natural Beauty Oils", fr: "Huiles de Beauté Naturelles", ar: "زيوت الجمال الطبيعية" },
     description: {
       en: "Cold-pressed Moroccan oils for hair, skin and nail-care formulations.",
@@ -30,6 +36,8 @@ export const collections: Collection[] = [
   },
   {
     slug: "hair-care-rituals",
+    image: "/images/collections/hair-care-rituals.webp",
+    imageAlt: { en: "Dried sidr leaves used in traditional Moroccan hair care", fr: "Feuilles de sidr séchées utilisées dans les soins capillaires marocains traditionnels", ar: "أوراق السدر المجففة المستخدمة في العناية التقليدية المغربية بالشعر" },
     name: { en: "Hair Care Rituals", fr: "Rituels de Soin Capillaire", ar: "طقوس العناية بالشعر" },
     description: {
       en: "Traditional botanical powders and oils used in Moroccan hair-care routines.",
@@ -40,6 +48,8 @@ export const collections: Collection[] = [
   },
   {
     slug: "traditional-colour-cosmetics",
+    image: "/images/collections/traditional-colour-cosmetics.webp",
+    imageAlt: { en: "Jars of blue Nila powder and red powder with metal lids", fr: "Pots de poudre de Nila bleue et de poudre rouge avec couvercles métalliques", ar: "برطمانات من مسحوق النيلة الأزرق والمسحوق الأحمر بأغطية معدنية" },
     name: { en: "Traditional Colour Cosmetics", fr: "Cosmétiques Colorés Traditionnels", ar: "مستحضرات التجميل الملونة التقليدية" },
     description: {
       en: "Nila and Aker Fassi powders used in traditional Moroccan colour-cosmetic preparations.",

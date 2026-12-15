@@ -1,5 +1,5 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ImagePlaceholder } from "@/components/ImagePlaceholder";
+import Image from "next/image";
 import type { Locale } from "@/i18n/routing";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -22,8 +22,14 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
         <h1 className="text-4xl font-semibold">{t("title")}</h1>
         <p className="mt-4 text-lg text-(--color-ink-soft)">{t("intro")}</p>
       </div>
-      <div className="mt-10 aspect-[21/9] overflow-hidden rounded-2xl bg-(--color-sand)">
-        <ImagePlaceholder label="Moroccan Souk Cosmetics" />
+      <div className="relative mt-10 aspect-[21/9] overflow-hidden rounded-2xl bg-(--color-sand)">
+        <Image
+          src="/images/site/about.webp"
+          alt="Carved terracotta clay pieces used in traditional Moroccan craft"
+          fill
+          sizes="100vw"
+          className="object-cover"
+        />
       </div>
       <div className="mt-10 max-w-2xl space-y-6">
         {paragraphs.map((key) => (

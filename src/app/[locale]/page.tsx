@@ -2,8 +2,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { ArrowRight } from "lucide-react";
 import { products, collections, rituals, blogPosts, t as loc } from "@/lib/data";
+import Image from "next/image";
 import { ProductCard } from "@/components/ProductCard";
-import { ImagePlaceholder } from "@/components/ImagePlaceholder";
 import { HeroSlider, type HeroSlideContent } from "@/components/HeroSlider";
 import type { Locale } from "@/i18n/routing";
 
@@ -94,8 +94,14 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       {/* 05 — Heritage */}
       <section className="bg-(--color-olive) py-20 text-(--color-ivory)">
         <div className="container-site grid gap-10 md:grid-cols-2 md:items-center">
-          <div className="aspect-[4/3] overflow-hidden rounded-2xl bg-(--color-olive-dark)">
-            <ImagePlaceholder label="Moroccan Beauty Heritage" />
+          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-(--color-olive-dark)">
+            <Image
+              src="/images/site/heritage-home.webp"
+              alt="Fresh pink rose petals used in Moroccan rose water"
+              fill
+              sizes="(min-width: 768px) 50vw, 100vw"
+              className="object-cover"
+            />
           </div>
           <div>
             <h2 className="text-3xl font-semibold md:text-4xl">{t("heritageSection.title")}</h2>

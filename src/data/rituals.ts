@@ -8,11 +8,15 @@ export interface Ritual {
   steps: LocalizedText[];
   precautions: LocalizedText;
   products: string[];
+  image: string;
+  imageAlt: LocalizedText;
 }
 
 export const rituals: Ritual[] = [
   {
     slug: "hammam-ritual",
+    image: "/images/rituals/hammam-ritual.webp",
+    imageAlt: { en: "Handcrafted carved terracotta tool used in Moroccan hammam care", fr: "Outil en terre cuite sculpté à la main utilisé dans les soins du hammam marocain", ar: "أداة من الطين الطرقي منحوتة يدويًا تُستخدم في العناية بالحمام المغربي" },
     name: { en: "The Moroccan Hammam Ritual", fr: "Le Rituel du Hammam Marocain", ar: "طقوس الحمام المغربي" },
     summary: {
       en: "The traditional Moroccan steam-bath exfoliation sequence, built around black soap, mechanical exfoliation and clay cleansing.",
@@ -39,6 +43,8 @@ export const rituals: Ritual[] = [
   },
   {
     slug: "hair-care-ritual",
+    image: "/images/rituals/hair-care-ritual.webp",
+    imageAlt: { en: "Tray of dropper bottles filled with golden Moroccan oil", fr: "Plateau de flacons compte-gouttes remplis d'huile marocaine dorée", ar: "صينية من زجاجات القطارة مملوءة بالزيت المغربي الذهبي" },
     name: { en: "Traditional Hair-Care Ritual", fr: "Rituel Capillaire Traditionnel", ar: "طقوس العناية بالشعر التقليدية" },
     summary: {
       en: "A pre-wash botanical hair treatment built around Sidr powder and finished with argan oil.",
@@ -65,6 +71,8 @@ export const rituals: Ritual[] = [
   },
   {
     slug: "facial-care-ritual",
+    image: "/images/rituals/facial-care-ritual.webp",
+    imageAlt: { en: "Rows of open clay mask jars seen from above", fr: "Rangées de pots de masque à l'argile ouverts vus de dessus", ar: "صفوف من برطمانات قناع الطين المفتوحة من الأعلى" },
     name: { en: "Facial Care with Moroccan Ingredients", fr: "Soin du Visage aux Ingrédients Marocains", ar: "العناية بالوجه بالمكونات المغربية" },
     summary: {
       en: "A gentle facial routine combining rose water toning, clay or prickly-pear-oil treatment, and argan oil finishing.",
@@ -91,6 +99,8 @@ export const rituals: Ritual[] = [
   },
   {
     slug: "colour-cosmetics-ritual",
+    image: "/images/rituals/colour-cosmetics-ritual.webp",
+    imageAlt: { en: "Close-up of natural Aker Fassi powder", fr: "Gros plan sur la poudre naturelle d'Aker Fassi", ar: "لقطة مقربة لمسحوق عكر فاسي الطبيعي" },
     name: { en: "Traditional Colour & Fragrance", fr: "Couleur et Parfum Traditionnels", ar: "اللون والعطر التقليديان" },
     summary: {
       en: "Nila and Aker Fassi powders used in traditional Moroccan colour-cosmetic routines.",

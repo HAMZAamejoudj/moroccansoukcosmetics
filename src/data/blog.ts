@@ -12,11 +12,15 @@ export interface BlogPost {
   date: string;
   relatedProducts: string[];
   sections: BlogSection[];
+  image: string;
+  imageAlt: LocalizedText;
 }
 
 export const blogPosts: BlogPost[] = [
   {
     slug: "guide-traditional-moroccan-beauty-collections",
+    image: "/images/blog/guide-traditional-moroccan-beauty-collections.webp",
+    imageAlt: { en: "Labelled jars of Moroccan face masks and oil dropper bottles", fr: "Pots étiquetés de masques visage marocains et flacons compte-gouttes d'huile", ar: "برطمانات مُعلَّمة لأقنعة الوجه المغربية وزجاجات قطارة الزيت" },
     date: "2026-11-10",
     title: {
       en: "A Professional Buyer's Guide to Traditional Moroccan Beauty Collections",
@@ -58,6 +62,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "blue-nila-powder-vs-stone",
+    image: "/images/blog/blue-nila-powder-vs-stone.webp",
+    imageAlt: { en: "Raw nila stones used to produce nila powder", fr: "Pierres de nila brutes utilisées pour produire la poudre de nila", ar: "أحجار النيلة الخام المستخدمة لإنتاج مسحوق النيلة" },
     date: "2026-11-17",
     title: {
       en: "Blue Nila Powder vs. Stone: Understanding the Two Formats",
@@ -99,6 +105,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "choosing-hammam-collection-products",
+    image: "/images/blog/choosing-hammam-collection-products.webp",
+    imageAlt: { en: "Range of Moroccan clay masks, black soap and dropper serums", fr: "Gamme de masques à l'argile marocains, savon noir et sérums en flacon compte-gouttes", ar: "مجموعة من أقنعة الطين المغربية والصابون الأسود وأمصال القطارة" },
     date: "2026-11-24",
     title: {
       en: "How to Choose Complementary Products for a Moroccan Hammam Collection",
@@ -132,6 +140,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "sidr-and-ghassoul-hair-care",
+    image: "/images/blog/sidr-and-ghassoul-hair-care.webp",
+    imageAlt: { en: "Hair serum, face wash and lotion bottles arranged together", fr: "Sérum capillaire, nettoyant visage et flacons de lotion réunis", ar: "سيروم الشعر وغسول الوجه وزجاجات اللوسيون مجتمعة" },
     date: "2026-12-01",
     title: {
       en: "Traditional Moroccan Hair-Care Powders: Sidr and Ghassoul",
@@ -165,6 +175,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "rose-water-hydrosol-or-formulated",
+    image: "/images/blog/rose-water-hydrosol-or-formulated.webp",
+    imageAlt: { en: "Bottle of rose water surrounded by dried rose buds", fr: "Flacon d'eau de rose entouré de boutons de rose séchés", ar: "زجاجة ماء الورد محاطة ببراعم الورد المجففة" },
     date: "2026-12-08",
     title: {
       en: "Moroccan Rose Water: Hydrosol or Formulated Floral Water?",
@@ -198,6 +210,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "building-heritage-gift-collection",
+    image: "/images/blog/building-heritage-gift-collection.webp",
+    imageAlt: { en: "Stacked jars of black soap, Ghassoul, Tabrima and Nila masks", fr: "Pots empilés de savon noir, Ghassoul, Tabrima et masques de Nila", ar: "برطمانات مكدسة من الصابون الأسود وأقنعة الغاسول والتبريمة والنيلة" },
     date: "2026-12-14",
     title: {
       en: "Building a Heritage-Inspired Moroccan Beauty Gift Collection",

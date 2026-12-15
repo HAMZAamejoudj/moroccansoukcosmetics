@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { blogPosts, getBlogPost, getRelatedProducts, t as loc } from "@/lib/data";
 import { ProductCardClient } from "@/components/ProductCardClient";
@@ -35,6 +36,7 @@ export default async function BlogPostPage({
     "@type": "BlogPosting",
     headline: loc(post.title, locale),
     datePublished: post.date,
+    image: `https://www.moroccansoukcosmetics.com${post.image}`,
   };
 
   return (
@@ -47,7 +49,17 @@ export default async function BlogPostPage({
         {t("publishedOn")} {post.date}
       </time>
       <h1 className="mt-2 text-3xl font-semibold md:text-4xl">{loc(post.title, locale)}</h1>
-      <p className="mt-4 text-lg text-(--color-ink-soft)">{loc(post.excerpt, locale)}</p>
+      <div className="relative mt-6 aspect-[16/9] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
+        <Image
+          src={post.image}
+          alt={loc(post.imageAlt, locale)}
+          fill
+          priority
+          sizes="(min-width: 1024px) 768px, 100vw"
+          className="object-cover"
+        />
+      </div>
+      <p className="mt-6 text-lg text-(--color-ink-soft)">{loc(post.excerpt, locale)}</p>
 
       <div className="mt-10 space-y-8">
         {post.sections.map((section, i) => (

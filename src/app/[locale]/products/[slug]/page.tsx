@@ -57,6 +57,7 @@ export default async function ProductDetailPage({
     name: loc(product.name, locale),
     description: loc(product.shortDescription, locale),
     category: category ? loc(category.name, locale) : undefined,
+    image: `https://www.moroccansoukcosmetics.com${product.image}`,
   };
 
   return (

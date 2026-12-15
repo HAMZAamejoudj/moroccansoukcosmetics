@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import Image from "next/image";
 import { rituals, getRitual, getRitualProducts, t as loc } from "@/lib/data";
 import { ProductCardClient } from "@/components/ProductCardClient";
 import type { Locale } from "@/i18n/routing";
@@ -30,6 +31,16 @@ export default async function RitualDetailPage({
 
   return (
     <div className="container-site py-16">
+      <div className="relative mb-10 aspect-[21/9] w-full overflow-hidden rounded-2xl bg-(--color-sand)">
+        <Image
+          src={ritual.image}
+          alt={loc(ritual.imageAlt, locale)}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
+      </div>
       <h1 className="text-4xl font-semibold">{loc(ritual.name, locale)}</h1>
       <p className="mt-3 max-w-2xl text-(--color-ink-soft)">{loc(ritual.summary, locale)}</p>
 
