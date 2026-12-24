@@ -24,6 +24,43 @@ export async function Footer({ locale }: { locale: Locale }) {
             className="h-9 w-auto"
           />
           <p className="mt-3 max-w-xs text-sm text-(--color-ink-soft)">{t("about")}</p>
+          <div className="mt-4 flex items-center gap-3">
+            <a
+              href={CONTACT.social.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-(--color-line) bg-(--color-white) text-(--color-olive) transition-colors hover:border-(--color-terracotta) hover:text-(--color-terracotta)"
+            >
+              <svg viewBox="0 0 24 24" className="h-4 w-4 fill-none stroke-current" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a
+              href={CONTACT.social.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-(--color-line) bg-(--color-white) text-(--color-olive) transition-colors hover:border-(--color-terracotta) hover:text-(--color-terracotta)"
+            >
+              <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden>
+                <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z" />
+              </svg>
+            </a>
+            <a
+              href={CONTACT.social.tiktok}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-(--color-line) bg-(--color-white) text-(--color-olive) transition-colors hover:border-(--color-terracotta) hover:text-(--color-terracotta)"
+            >
+              <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden>
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.34 0 .66.06.96.16V8.96a6.34 6.34 0 0 0-.96-.08A6.33 6.33 0 0 0 3 15.22a6.33 6.33 0 0 0 6.33 6.33 6.33 6.33 0 0 0 6.34-6.33V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-.86-.07Z" />
+              </svg>
+            </a>
+          </div>
         </div>
 
         <div>
@@ -31,7 +68,7 @@ export async function Footer({ locale }: { locale: Locale }) {
           <ul className="mt-3 space-y-2">
             {categories.map((c) => (
               <li key={c.slug}>
-                <Link href={`/products?category=${c.slug}`} className="text-sm text-(--color-ink-soft) hover:text-(--color-terracotta)">
+                <Link href={`/products?category=${c.slug}`} rel="nofollow" className="text-sm text-(--color-ink-soft) hover:text-(--color-terracotta)">
                   {loc(c.name, locale)}
                 </Link>
               </li>

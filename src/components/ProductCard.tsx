@@ -11,10 +11,7 @@ export async function ProductCard({ product, locale }: { product: Product; local
   const category = getCategory(product.category);
 
   return (
-    <Link
-      href={`/products/${product.slug}`}
-      className="group flex h-full flex-col overflow-hidden rounded-2xl border border-(--color-line) bg-(--color-white) transition-shadow hover:shadow-lg"
-    >
+    <div className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-(--color-line) bg-(--color-white) transition-shadow hover:shadow-lg">
       <div className="relative aspect-[4/3] w-full overflow-hidden bg-(--color-sand)">
         <Image
           src={product.image}
@@ -30,16 +27,21 @@ export async function ProductCard({ product, locale }: { product: Product; local
             {loc(category.name, locale)}
           </span>
         )}
-        <h3 className="font-display text-lg font-semibold text-(--color-ink)">
-          {loc(product.name, locale)}
-        </h3>
+        <p className="font-display text-lg font-semibold text-(--color-ink)">
+          <Link
+            href={`/products/${product.slug}`}
+            className="after:absolute after:inset-0 focus:outline-none"
+          >
+            {loc(product.name, locale)}
+          </Link>
+        </p>
         <p className="line-clamp-2 flex-1 text-sm text-(--color-ink-soft)">
           {loc(product.shortDescription, locale)}
         </p>
-        <span className="mt-2 text-sm font-medium text-(--color-olive) group-hover:text-(--color-terracotta)">
+        <span className="mt-2 text-sm font-medium text-(--color-olive) group-hover:text-(--color-terracotta)" aria-hidden>
           {t("viewDetails")} →
         </span>
       </div>
-    </Link>
+    </div>
   );
 }

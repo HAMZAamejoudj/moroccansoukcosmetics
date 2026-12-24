@@ -36,9 +36,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           {collections.map((c) => (
-            <Link
+            <div
               key={c.slug}
-              href={`/collections/${c.slug}`}
               className="group relative flex min-h-56 flex-col justify-end overflow-hidden rounded-2xl border border-(--color-line) bg-(--color-sand) p-8"
             >
               <CollectionIcon
@@ -46,13 +45,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 className="mb-4 h-12 w-12 text-(--color-olive) transition-transform duration-300 group-hover:scale-105"
               />
               <p className="font-display text-2xl font-semibold text-(--color-olive)">
-                {loc(c.name, locale)}
+                <Link href={`/collections/${c.slug}`} className="after:absolute after:inset-0">
+                  {loc(c.name, locale)}
+                </Link>
               </p>
               <p className="mt-2 max-w-md text-sm text-(--color-ink-soft)">{loc(c.description, locale)}</p>
-              <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-(--color-terracotta)">
+              <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-(--color-terracotta)" aria-hidden>
                 {common("viewAll")} <ArrowRight size={14} />
               </span>
-            </Link>
+            </div>
           ))}
         </div>
       </section>
@@ -85,28 +86,31 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           {rituals.map((r) => (
-              <Link
-                key={r.slug}
-                href={`/rituals/${r.slug}`}
-                className="group flex items-start gap-4 rounded-2xl border border-(--color-line) bg-(--color-white) p-6 transition-colors hover:border-(--color-terracotta)"
-              >
-                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-(--color-sand) p-2.5">
-                  <img
-                    src={`/images/rituals/icons/${r.slug}.png`}
-                    alt={loc(r.name, locale)}
-                    className="h-9 w-9 object-contain transition-transform duration-300 group-hover:scale-105"
-                    loading="lazy"
-                  />
-                </div>
-                <div>
-                  <p className="font-display text-xl font-semibold text-(--color-olive)">{loc(r.name, locale)}</p>
-                  <p className="mt-2 text-sm text-(--color-ink-soft)">{loc(r.summary, locale)}</p>
-                  <span className="mt-4 inline-block text-sm font-medium text-(--color-terracotta)">
-                    {t("ritualsSection.cta")} →
-                  </span>
-                </div>
-              </Link>
-            ))}
+            <div
+              key={r.slug}
+              className="group relative flex items-start gap-4 rounded-2xl border border-(--color-line) bg-(--color-white) p-6 transition-colors hover:border-(--color-terracotta)"
+            >
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-(--color-sand) p-2.5">
+                <img
+                  src={`/images/rituals/icons/${r.slug}.png`}
+                  alt={loc(r.name, locale)}
+                  className="h-9 w-9 object-contain transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+              <div>
+                <p className="font-display text-xl font-semibold text-(--color-olive)">
+                  <Link href={`/rituals/${r.slug}`} className="after:absolute after:inset-0">
+                    {loc(r.name, locale)}
+                  </Link>
+                </p>
+                <p className="mt-2 text-sm text-(--color-ink-soft)">{loc(r.summary, locale)}</p>
+                <span className="mt-4 inline-block text-sm font-medium text-(--color-terracotta)" aria-hidden>
+                  {t("ritualsSection.cta")} →
+                </span>
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -114,12 +118,14 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <section className="bg-(--color-olive) py-20 text-(--color-ivory)">
         <div className="container-site grid gap-10 md:grid-cols-2 md:items-center">
           <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-(--color-olive-dark)">
-            <Image
-              src="/images/site/about.webp"
-              alt="Moroccan Souk Cosmetics heritage and craftsmanship"
-              fill
-              sizes="(min-width: 768px) 50vw, 100vw"
-              className="object-cover scale-115"
+            <video
+              src="/videos/tabrima-powder.mp4"
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+              className="h-full w-full object-cover"
             />
           </div>
           <div>
@@ -178,10 +184,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {blogPosts.slice(0, 3).map((post) => (
-              <Link
+              <div
                 key={post.slug}
-                href={`/blog/${post.slug}`}
-                className="group overflow-hidden rounded-2xl border border-(--color-line) bg-(--color-white) transition-colors hover:border-(--color-terracotta)"
+                className="group relative overflow-hidden rounded-2xl border border-(--color-line) bg-(--color-white) transition-colors hover:border-(--color-terracotta)"
               >
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-(--color-sand)">
                   <Image
@@ -193,10 +198,14 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   />
                 </div>
                 <div className="p-6">
-                  <p className="font-display text-lg font-semibold text-(--color-ink)">{loc(post.title, locale)}</p>
+                  <p className="font-display text-lg font-semibold text-(--color-ink)">
+                    <Link href={`/blog/${post.slug}`} className="after:absolute after:inset-0">
+                      {loc(post.title, locale)}
+                    </Link>
+                  </p>
                   <p className="mt-2 line-clamp-3 text-sm text-(--color-ink-soft)">{loc(post.excerpt, locale)}</p>
                 </div>
-              </Link>
+              </div>
             ))}
           </div>
         </div>
